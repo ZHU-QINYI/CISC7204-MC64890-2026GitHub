@@ -1,0 +1,5 @@
+﻿fold,train_start,train_end,validation_start,validation_end,n_train,n_validation
+1,2011Q3,2017Q4,2018Q1,2019Q1,26,5
+2,2011Q3,2019Q1,2019Q2,2020Q2,31,5
+3,2011Q3,2020Q2,2020Q3,2021Q3,36,5
+4,2011Q3,2021Q3,2021Q4,2022Q4,41,5

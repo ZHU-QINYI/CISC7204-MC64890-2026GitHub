@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<getIndicatorIDResult xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.dsec.gov.mo/">
+  <StatusCode>0</StatusCode>
+  <DSECIndicators>
+    <DSECIndicator>
+      <IndicatorID>50136</IndicatorID>
+      <Description>Total</Description>
+      <HierarchicalDescription>External merchandise trade -- External Merchandise Trade Statistics -- Re-exports -- Total</HierarchicalDescription>
+      <Val>true</Val>
+      <SPV>true</SPV>
+      <PPV>true</PPV>
+      <POT>false</POT>
+      <SPD>true</SPD>
+      <PPD>true</PPD>
+      <AvailableDataPeriod>
+        <DataPeriod>Yearly</DataPeriod>
+        <DataPeriod>Monthly</DataPeriod>
+        <DataPeriod>Quarterly</DataPeriod>
+      </AvailableDataPeriod>
+      <MinYear>2000</MinYear>
+      <MaxYear>2026</MaxYear>
+    </DSECIndicator>
+  </DSECIndicators>
+</getIndicatorIDResult>

@@ -1,0 +1,92 @@
+{
+  "data/provenance/dsec_additional_search.json": {
+    "sha256": "68cb7d67a68253ebfa00eb928dee35152d0e57576ef2684cce8294ed91ebd064"
+  },
+  "data/provenance/dsec_completed_lookup.json": {
+    "sha256": "9ccb6147242070141f7af213a2edc1ac97bbf70682414739c41e8fe24b094e1a"
+  },
+  "data/provenance/dsec_metadata_enquiries.json": {
+    "sha256": "af15638497244b90e77312f8247fa653d516ead5cf111fa5e0c7d4db70a41bdc"
+  },
+  "data/provenance/field_registry.json": {
+    "sha256": "6813ac30ded2de8c521c0512d4f115a32144535653c0c2f65b2168613156e4ec"
+  },
+  "data/provenance/indicator_1051.xml": {
+    "sha256": "5aeecf52be4e9ccc8b9cebc10549e5e0fb0679acefdd3d302c9744bf95d48012"
+  },
+  "data/provenance/indicator_11116.xml": {
+    "sha256": "0f57e23854847cc7ee6b309daa3570a88bfe4edba6ba311418e9641560b7bf4b"
+  },
+  "data/provenance/indicator_1124.xml": {
+    "sha256": "b92d6333cc3eae9ee40eec515ef66e3c110fd9ebc5b279f6072b161a7124d5d6"
+  },
+  "data/provenance/indicator_2116.xml": {
+    "sha256": "d3088380c26738ccc52119b612cf883a697330fbb0dbb62ae36482b05e7a312c"
+  },
+  "data/provenance/indicator_50131.xml": {
+    "sha256": "ecc010548f85532e337afb10cd0f89fdca8f812397dbffd54db0707511ca0465"
+  },
+  "data/provenance/indicator_50136.xml": {
+    "sha256": "0fbe01bf40720a3bf035a395da83401c999a8f3a0dc874fe9a0dfc1ecaab5289"
+  },
+  "data/provenance/indicator_5029.xml": {
+    "sha256": "6131d1e6206c96015368b24a451371d1e7d1aae04de681673ab0526f9a4fb165"
+  },
+  "data/provenance/indicator_5035.xml": {
+    "sha256": "08c73d739c137dd024634bd55832225fa669a2efbdc69eac6d5dd7f959c866d1"
+  },
+  "data/provenance/indicator_5057.xml": {
+    "sha256": "9fefeef30207bfd1e2d67ff979568fd15fda7e556c72ad210f726e4f10b5dce7"
+  },
+  "data/provenance/indicator_55057.xml": {
+    "sha256": "1c6366b660989b3045b81b48496c66073b464399b649472668df3a92c4826fb2"
+  },
+  "data/provenance/indicator_60772.xml": {
+    "sha256": "eb083b813eae99d0d99e32f3395061a94cf676504b02aac61f7fccf9c643cc88"
+  },
+  "data/provenance/indicator_60773.xml": {
+    "sha256": "67e14371695939b561df4050b274d21143ec5c773ca2c4b6451084d0d5739855"
+  },
+  "data/provenance/indicator_60774.xml": {
+    "sha256": "155bfada74598080d5c751f2b3f488513e3076a4d2ff847e63ca35e94372ecc5"
+  },
+  "data/provenance/indicator_65050.xml": {
+    "sha256": "4866d79c01939ac539ef888f1d641bea08a8f766ad74b1f80e949ff42a7de50a"
+  },
+  "data/provenance/indicator_65060.xml": {
+    "sha256": "287fae0c31e7de1909708b73cab24b5f311a52b45a31df2eaed28b6315fa86ee"
+  },
+  "data/provenance/indicator_65068.xml": {
+    "sha256": "597c88fbba4c3aaafb2a7998fc488dfddab6817063cca2606ab8727ffce1db60"
+  },
+  "data/provenance/indicator_65071.xml": {
+    "sha256": "3fe8f9c08287b98bf39e79798663b6f7e7d4dda97d66326c8074b3f5e5ab9479"
+  },
+  "data/provenance/search_all_imported_goods.xml": {
+    "sha256": "ebeced67e46c33a61771e56a0fd2c35b5957b4e118664c8a02117d2742a98920"
+  },
+  "data/provenance/search_arrivals.xml": {
+    "sha256": "67034ee3e57c95118b4a2e087040da94a38251d9baf43d9e03d117c9a0a0b0cb"
+  },
+  "data/provenance/search_domestic_exports.xml": {
+    "sha256": "ebeced67e46c33a61771e56a0fd2c35b5957b4e118664c8a02117d2742a98920"
+  },
+  "data/provenance/search_imports.xml": {
+    "sha256": "92610a1a59216a7cbad37b466531c91aa53735fcdd0074dc2008306ab3b4947e"
+  },
+  "data/provenance/search_mode_entry.xml": {
+    "sha256": "ebeced67e46c33a61771e56a0fd2c35b5957b4e118664c8a02117d2742a98920"
+  },
+  "data/provenance/search_reexports.xml": {
+    "sha256": "ebeced67e46c33a61771e56a0fd2c35b5957b4e118664c8a02117d2742a98920"
+  },
+  "data/provenance/search_total.xml": {
+    "sha256": "cdcc3c4aa28b9140f7d69b90d366cfac5f18e43918ed1f9bd94518858ec4b55d"
+  },
+  "data/provenance/search_visitors.xml": {
+    "sha256": "b4b38aef0a77d04d38b6a7913e4edbe170811f0bfdc2b94c8e8af00c0dd6d855"
+  },
+  "data/provenance/search_visitors_leaf.xml": {
+    "sha256": "038c1667a35bfd1e4a46230c50e8d68edee898f36186561c7b8766a2117d592b"
+  }
+}

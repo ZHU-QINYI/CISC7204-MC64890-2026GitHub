@@ -1,0 +1,57 @@
+{
+  "main_sample": {
+    "start": "2011Q1",
+    "end": "2026Q2",
+    "quarters": 62
+  },
+  "price_sample": {
+    "start": "2010Q1",
+    "end": "2026Q2",
+    "quarters": 66
+  },
+  "training_n": 46,
+  "test_n": 14,
+  "selected_model_training_CV": "AR1",
+  "test_R2": -0.5588233794725144,
+  "test_RMSE": 2.3357694170817176,
+  "zero_growth_RMSE": 2.5893244990171636,
+  "raw_hashes_unchanged": true,
+  "source_hashes": {
+    "dsec.xlsx": "cb2476b69687d2d836329dd899e2ac896107d96130a9410d72866a843a22653b",
+    "dsec_extended.xlsx": "d1e4f520a1eb27ce8465595d3edc536335d5b26c987c5c7e856d63e464e2accf"
+  },
+  "software": {
+    "python": "3.11.0",
+    "pandas": "2.2.3",
+    "numpy": "2.2.3",
+    "matplotlib": "3.10.1",
+    "seaborn": "0.13.2",
+    "scipy": "1.15.2",
+    "statsmodels": "0.14.4",
+    "scikit-learn": "1.9.1",
+    "plotly": "7.1.0",
+    "openpyxl": "3.1.5"
+  },
+  "core_figure_count": 6,
+  "supplementary_figure_count": 5,
+  "interactive_html": true,
+  "folium_map": true,
+  "dash_dashboard": true,
+  "reference_tables_matched": true,
+  "data_cleaning_provenance": {
+    "dictionary_fields_with_frequency_and_source": 28,
+    "annual_background_dictionary_fields": 8,
+    "official_metadata_indicator_definitions_checked": 17,
+    "new_trade_definition_ids": {
+      "domestic_exports": "50131",
+      "reexports": "50136",
+      "imports": "2116"
+    },
+    "visitor_total_indicator_id": "UNRESOLVED",
+    "historical_dsec_download_and_revision_vintages": "not supplied; explicitly recorded as unresolved",
+    "original_input_files_hash_matched": 9,
+    "transaction_value_2011_annual_minus_monthly": 3.0,
+    "actual_annual_background_provider": "World Bank WDI; WITS contextual link only"
+  },
+  "note": "Exploratory association and retrospective temporal evaluation; no causal or real-time forecasting claim."
+}

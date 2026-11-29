@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="utf-8"?>
+<getIndicatorIDResult xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.dsec.gov.mo/">
+  <StatusCode>0</StatusCode>
+  <DSECIndicators>
+    <DSECIndicator>
+      <IndicatorID>14013</IndicatorID>
+      <Description>Same-day Visitors by Mode of Transport</Description>
+      <HierarchicalDescription>Tourism and services -- Tourism -- Visitors -- Number of Visitors and Non-Residents -- Same-day Visitors by Mode of Transport</HierarchicalDescription>
+      <Val>true</Val>
+      <SPV>true</SPV>
+      <PPV>true</PPV>
+      <POT>false</POT>
+      <SPD>true</SPD>
+      <PPD>true</PPD>
+      <AvailableDataPeriod>
+        <DataPeriod>Yearly</DataPeriod>
+        <DataPeriod>Monthly</DataPeriod>
+        <DataPeriod>Quarterly</DataPeriod>
+      </AvailableDataPeriod>
+      <MinYear>2000</MinYear>
+      <MaxYear>2007</MaxYear>
+    </DSECIndicator>
+    <DSECIndicator>
+      <IndicatorID>14302</IndicatorID>
+      <Description>Visitors by Issuing Place of Travel Document</Description>
+      <HierarchicalDescription>Tourism and services -- Tourism -- Visitors -- Average Length of Stay of Visitors -- Visitors by Issuing Place of Travel Document</HierarchicalDescription>
+      <Val>true</Val>
+      <SPV>false</SPV>
+      <PPV>false</PPV>
+      <POT>false</POT>
+      <SPD>true</SPD>
+      <PPD>true</PPD>
+      <AvailableDataPeriod>
+        <DataPeriod>Yearly</DataPeriod>
+        <DataPeriod>Monthly</DataPeriod>
+        <DataPeriod>Quarterly</DataPeriod>
+      </AvailableDataPeriod>
+      <MinYear>2011</MinYear>
+      <MaxYear>2026</MaxYear>
+    </DSECIndicator>
+    <DSECIndicator>
+      <IndicatorID>14330</IndicatorID>
+      <Description>Overnight Visitors by Issuing Place of Travel Document</Description>
+      <HierarchicalDescription>Tourism and services -- Tourism -- Visitors -- Average Length of Stay of Visitors -- Overnight Visitors by Issuing Place of Travel Document</HierarchicalDescription>
+      <Val>true</Val>
+      <SPV>false</SPV>
+      <PPV>false</PPV>
+      <POT>false</POT>
+      <SPD>true</SPD>
+      <PPD>true</PPD>
+      <AvailableDataPeriod>
+        <DataPeriod>Yearly</DataPeriod>
+        <DataPeriod>Monthly</DataPeriod>
+        <DataPeriod>Quarterly</DataPeriod>
+      </AvailableDataPeriod>
+      <MinYear>2011</MinYear>
+      <MaxYear>2026</MaxYear>
+    </DSECIndicator>
+    <DSECIndicator>
+      <IndicatorID>14358</IndicatorID>
+      <Description>Same-Day Visitors by Issuing Place of Travel Document</Description>
+      <HierarchicalDescription>Tourism and services -- Tourism -- Visitors -- Average Length of Stay of Visitors -- Same-Day Visitors by Issuing Place of Travel Document</HierarchicalDescription>
+      <Val>true</Val>
+      <SPV>false</SPV>
+      <PPV>false</PPV>
+      <POT>false</POT>
+      <SPD>true</SPD>
+      <PPD>true</PPD>
+      <AvailableDataPeriod>
+        <DataPeriod>Yearly</DataPeriod>
+        <DataPeriod>Monthly</DataPeriod>
+        <DataPeriod>Quarterly</DataPeriod>
+      </AvailableDataPeriod>
+      <MinYear>2011</MinYear>
+      <MaxYear>2026</MaxYear>
+    </DSECIndicator>
+    <DSECIndicator>
+      <IndicatorID>14396</IndicatorID>
+      <Description>Total non-gaming spending of visitors</Description>
+      <HierarchicalDescription>Tourism and services -- Tourism -- Non-gaming spending of visitors -- Data derived by extrapolation -- Total non-gaming spending of visitors</HierarchicalDescription>
+      <Val>true</Val>
+      <SPV>true</SPV>
+      <PPV>true</PPV>
+      <POT>false</POT>
+      <SPD>true</SPD>
+      <PPD>true</PPD>
+      <AvailableDataPeriod>
+        <DataPeriod>Yearly</DataPeriod>
+        <DataPeriod>Quarterly</DataPeriod>
+      </AvailableDataPeriod>
+      <MinYear>2010</MinYear>
+      <MaxYear>2026</MaxYear>
+    </DSECIndicator>
+    <DSECIndicator>
+      <IndicatorID>14475</IndicatorID>
+      <Description>Total non-gaming spending of overnight visitors</Description>
+      <HierarchicalDescription>Tourism and services -- Tourism -- Non-gaming spending of visitors -- Data derived by extrapolation -- Total non-gaming spending of visitors -- Total non-gaming spending of overnight visitors</HierarchicalDescription>
+      <Val>true</Val>
+      <SPV>true</SPV>
+      <PPV>true</PPV>
+      <POT>true</POT>
+      <SPD>true</SPD>
+      <PPD>true</PPD>
+      <AvailableDataPeriod>
+        <DataPeriod>Yearly</DataPeriod>
+        <DataPeriod>Quarterly</DataPeriod>
+      </AvailableDataPeriod>
+      <MinYear>2010</MinYear>
+      <MaxYear>2026</MaxYear>
+    </DSECIndicator>
+    <DSECIndicator>
+      <IndicatorID>14476</IndicatorID>
+      <Description>Total non-gaming spending of same-day visitors</Description>
+      <HierarchicalDescription>Tourism and services -- Tourism -- Non-gaming spending of visitors -- Data derived by extrapolation -- Total non-gaming spending of visitors -- Total non-gaming spending of same-day visitors</HierarchicalDescription>
+      <Val>true</Val>
+      <SPV>true</SPV>
+      <PPV>true</PPV>
+      <POT>true</POT>
+      <SPD>true</SPD>
+      <PPD>true</PPD>
+      <AvailableDataPeriod>
+        <DataPeriod>Yearly</DataPeriod>
+        <DataPeriod>Quarterly</DataPeriod>
+      </AvailableDataPeriod>
+      <MinYear>2010</MinYear>
+      <MaxYear>2026</MaxYear>
+    </DSECIndicator>
+    <DSECIndicator>
+      <IndicatorID>60896</IndicatorID>
+      <Description>Visitors by Issuing Place of Travel Document</Description>
+      <HierarchicalDescription>Tourism and services -- Tourism -- Visitors -- Cumulative average length of stay of visitors -- Visitors by Issuing Place of Travel Document</HierarchicalDescription>
+      <Val>true</Val>
+      <SPV>false</SPV>
+      <PPV>false</PPV>
+      <POT>false</POT>
+      <SPD>true</SPD>
+      <PPD>true</PPD>
+      <AvailableDataPeriod>
+        <DataPeriod>Yearly</DataPeriod>
+        <DataPeriod>Monthly</DataPeriod>
+        <DataPeriod>Quarterly</DataPeriod>
+      </AvailableDataPeriod>
+      <MinYear>2011</MinYear>
+      <MaxYear>2026</MaxYear>
+    </DSECIndicator>
+    <DSECIndicator>
+      <IndicatorID>60924</IndicatorID>
+      <Description>Overnight Visitors by Issuing Place of Travel Document</Description>
+      <HierarchicalDescription>Tourism and services -- Tourism -- Visitors -- Cumulative average length of stay of visitors -- Overnight Visitors by Issuing Place of Travel Document</HierarchicalDescription>
+      <Val>true</Val>
+      <SPV>false</SPV>
+      <PPV>false</PPV>
+      <POT>false</POT>
+      <SPD>true</SPD>
+      <PPD>true</PPD>
+      <AvailableDataPeriod>
+        <DataPeriod>Yearly</DataPeriod>
+        <DataPeriod>Monthly</DataPeriod>
+        <DataPeriod>Quarterly</DataPeriod>
+      </AvailableDataPeriod>
+      <MinYear>2011</MinYear>
+      <MaxYear>2026</MaxYear>
+    </DSECIndicator>
+    <DSECIndicator>
+      <IndicatorID>60952</IndicatorID>
+      <Description>Same-Day Visitors by Issuing Place of Travel Document</Description>
+      <HierarchicalDescription>Tourism and services -- Tourism -- Visitors -- Cumulative average length of stay of visitors -- Same-Day Visitors by Issuing Place of Travel Document</HierarchicalDescription>
+      <Val>true</Val>
+      <SPV>false</SPV>
+      <PPV>false</PPV>
+      <POT>false</POT>
+      <SPD>true</SPD>
+      <PPD>true</PPD>
+      <AvailableDataPeriod>
+        <DataPeriod>Yearly</DataPeriod>
+        <DataPeriod>Monthly</DataPeriod>
+        <DataPeriod>Quarterly</DataPeriod>
+      </AvailableDataPeriod>
+      <MinYear>2011</MinYear>
+      <MaxYear>2026</MaxYear>
+    </DSECIndicator>
+    <DSECIndicator>
+      <IndicatorID>66884</IndicatorID>
+      <Description>Visitors from the Greater Bay Area</Description>
+      <HierarchicalDescription>Tourism and services -- Tourism -- Visitors -- Visitor Arrivals -- Number of visitors in and after 2008 -- Same-day Visitors -- Visitors from the Greater Bay Area</HierarchicalDescription>
+      <Val>true</Val>
+      <SPV>true</SPV>
+      <PPV>true</PPV>
+      <POT>false</POT>
+      <SPD>true</SPD>
+      <PPD>true</PPD>
+      <AvailableDataPeriod>
+        <DataPeriod>Yearly</DataPeriod>
+        <DataPeriod>Monthly</DataPeriod>
+        <DataPeriod>Quarterly</DataPeriod>
+      </AvailableDataPeriod>
+      <MinYear>2017</MinYear>
+      <MaxYear>2026</MaxYear>
+    </DSECIndicator>
+    <DSECIndicator>
+      <IndicatorID>66895</IndicatorID>
+      <Description>Visitors from the Greater Bay Area</Description>
+      <HierarchicalDescription>Tourism and services -- Tourism -- Visitors -- Visitor Arrivals -- Number of visitors in and after 2008 -- Overnight Visitors -- Visitors from the Greater Bay Area</HierarchicalDescription>
+      <Val>true</Val>
+      <SPV>true</SPV>
+      <PPV>true</PPV>
+      <POT>false</POT>
+      <SPD>true</SPD>
+      <PPD>true</PPD>
+      <AvailableDataPeriod>
+        <DataPeriod>Yearly</DataPeriod>
+        <DataPeriod>Monthly</DataPeriod>
+        <DataPeriod>Quarterly</DataPeriod>
+      </AvailableDataPeriod>
+      <MinYear>2017</MinYear>
+      <MaxYear>2026</MaxYear>
+    </DSECIndicator>
+    <DSECIndicator>
+      <IndicatorID>68647</IndicatorID>
+      <Description>Professional Visitors</Description>
+      <HierarchicalDescription>Tourism and services -- MICE -- Exhibitors and Professional Visitors of Exhibitions -- Professional Visitors</HierarchicalDescription>
+      <Val>true</Val>
+      <SPV>true</SPV>
+      <PPV>true</PPV>
+      <POT>false</POT>
+      <SPD>true</SPD>
+      <PPD>true</PPD>
+      <AvailableDataPeriod>
+        <DataPeriod>Yearly</DataPeriod>
+        <DataPeriod>Quarterly</DataPeriod>
+      </AvailableDataPeriod>
+      <MinYear>2014</MinYear>
+      <MaxYear>2026</MaxYear>
+    </DSECIndicator>
+    <DSECIndicator>
+      <IndicatorID>68892</IndicatorID>
+      <Description>Visitors from Chinese mainland travelling under the "tourist group multi-entry measure"</Description>
+      <HierarchicalDescription>Tourism and services -- Tourism -- Visitors -- Visitor Arrivals -- Number of visitors in and after 2008 -- Visitors -- Visitors from Chinese mainland travelling under the "tourist group multi-entry measure"</HierarchicalDescription>
+      <Val>true</Val>
+      <SPV>true</SPV>
+      <PPV>true</PPV>
+      <POT>false</POT>
+      <SPD>true</SPD>
+      <PPD>true</PPD>
+      <AvailableDataPeriod>
+        <DataPeriod>Yearly</DataPeriod>
+        <DataPeriod>Monthly</DataPeriod>
+        <DataPeriod>Quarterly</DataPeriod>
+      </AvailableDataPeriod>
+      <MinYear>2024</MinYear>
+      <MaxYear>2026</MaxYear>
+    </DSECIndicator>
+    <DSECIndicator>
+      <IndicatorID>68893</IndicatorID>
+      <Description>Visitors from Chinese mainland travelling under the "one trip per week measure"</Description>
+      <HierarchicalDescription>Tourism and services -- Tourism -- Visitors -- Visitor Arrivals -- Number of visitors in and after 2008 -- Visitors -- Visitors from Chinese mainland travelling under the "one trip per week measure"</HierarchicalDescription>
+      <Val>true</Val>
+      <SPV>true</SPV>
+      <PPV>true</PPV>
+      <POT>false</POT>
+      <SPD>true</SPD>
+      <PPD>true</PPD>
+      <AvailableDataPeriod>
+        <DataPeriod>Yearly</DataPeriod>
+        <DataPeriod>Monthly</DataPeriod>
+        <DataPeriod>Quarterly</DataPeriod>
+      </AvailableDataPeriod>
+      <MinYear>2025</MinYear>
+      <MaxYear>2026</MaxYear>
+    </DSECIndicator>
+    <DSECIndicator>
+      <IndicatorID>68894</IndicatorID>
+      <Description>Visitors from Chinese mainland travelling under the "multiple-entry measure"</Description>
+      <HierarchicalDescription>Tourism and services -- Tourism -- Visitors -- Visitor Arrivals -- Number of visitors in and after 2008 -- Visitors -- Visitors from Chinese mainland travelling under the "multiple-entry measure"</HierarchicalDescription>
+      <Val>true</Val>
+      <SPV>true</SPV>
+      <PPV>true</PPV>
+      <POT>false</POT>
+      <SPD>true</SPD>
+      <PPD>true</PPD>
+      <AvailableDataPeriod>
+        <DataPeriod>Yearly</DataPeriod>
+        <DataPeriod>Monthly</DataPeriod>
+        <DataPeriod>Quarterly</DataPeriod>
+      </AvailableDataPeriod>
+      <MinYear>2025</MinYear>
+      <MaxYear>2026</MaxYear>
+    </DSECIndicator>
+  </DSECIndicators>
+</getIndicatorIDResult>

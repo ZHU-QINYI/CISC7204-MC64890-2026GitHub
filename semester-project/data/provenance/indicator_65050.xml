@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<getIndicatorIDResult xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.dsec.gov.mo/">
+  <StatusCode>0</StatusCode>
+  <DSECIndicators>
+    <DSECIndicator>
+      <IndicatorID>65050</IndicatorID>
+      <Description>Macao</Description>
+      <HierarchicalDescription>Construction and real estate transaction -- Residential property price index(2011=100) -- Overall -- By district -- Macao</HierarchicalDescription>
+      <Val>true</Val>
+      <SPV>true</SPV>
+      <PPV>true</PPV>
+      <POT>false</POT>
+      <SPD>true</SPD>
+      <PPD>true</PPD>
+      <AvailableDataPeriod>
+        <DataPeriod>Yearly</DataPeriod>
+        <DataPeriod>Quarterly</DataPeriod>
+        <DataPeriod>ThreeConsecutiveMonths</DataPeriod>
+      </AvailableDataPeriod>
+      <MinYear>2011</MinYear>
+      <MaxYear>2026</MaxYear>
+    </DSECIndicator>
+  </DSECIndicators>
+</getIndicatorIDResult>

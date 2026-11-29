@@ -1,0 +1,29 @@
+﻿variable,label,unit,indicator_id,rule
+quarter,日历季度键,YYYYQ1至YYYYQ4,derived,一行一个季度；按季度键排序和连接
+hpi,住宅楼价指数_整体(2011=100),"index, 2011=100",65050,Join on quarter; no interpolation or forward fill
+hpi_existing,住宅楼价指数_现货(2011=100),"index, 2011=100",65060,Join on quarter; no interpolation or forward fill
+hpi_presale,住宅楼价指数_楼花(2011=100),"index, 2011=100",65068,Join on quarter; no interpolation or forward fill
+price_sqm,住宅每平方米平均成交价 新版优先旧版补缺,澳门元/平方米,65071/5057,仅采用2010Q1及以后的真实季度观测；不与指数混接
+income_total,月工作收入中位数_总体(澳门元),MOP per month; quarterly observation,11116,Join on quarter; no interpolation or forward fill
+income_resident,本地居民月工作收入中位数(澳门元),MOP per month; quarterly observation,55057,Join on quarter; no interpolation or forward fill
+gaming_exports,博彩服务出口(百万澳门元),"MOP million, current prices",60773,Join on quarter; no interpolation or forward fill
+other_tourism_exports,其他旅游服务出口(百万澳门元),"MOP million, current prices",60774,Join on quarter; no interpolation or forward fill
+tourism_exports,非本地居民消费支出(百万澳门元),"MOP million, current prices",60772,Join on quarter; no interpolation or forward fill
+service_exports,服务出口(百万澳门元),"MOP million, current prices",1124,Join on quarter; no interpolation or forward fill
+domestic_exports,本地产品出口(百万澳门元),MOP million,not supplied,Prefer official quarter; otherwise sum only 3 complete months
+reexports,再出口(百万澳门元),MOP million,not supplied,Prefer official quarter; otherwise sum only 3 complete months
+imports,进口(百万澳门元),MOP million,not supplied,Prefer official quarter; otherwise sum only 3 complete months
+visitors,入境旅客(人次),persons (arrivals),not supplied,Prefer official quarter; otherwise sum only 3 complete months
+gaming_ggr,幸运博彩毛收入(百万澳门元),MOP million,1051,Sum only if 3 nonmissing months; otherwise NA
+gaming_ggr_month_count,gaming_ggr季度有效月份数,0至3个月,derived,流量合计要求三个不同月份均有数值；不足三个月时全季值为空
+housing_transaction_value,住宅买卖价值(百万澳门元),MOP million,5035,Sum only if 3 nonmissing months; otherwise NA
+housing_transaction_value_month_count,housing_transaction_value季度有效月份数,0至3个月,derived,流量合计要求三个不同月份均有数值；不足三个月时全季值为空
+housing_transaction_count,住宅买卖数目(宗),transactions,5029,Sum only if 3 nonmissing months; otherwise NA
+housing_transaction_count_month_count,housing_transaction_count季度有效月份数,0至3个月,derived,流量合计要求三个不同月份均有数值；不足三个月时全季值为空
+goods_exports,商品出口合计,百万澳门元,derived,本地产品出口 + 再出口
+goods_trade_balance,商品贸易差额,百万澳门元,derived,商品出口合计 - 进口；负值表示逆差
+gaming_share_service_exports,博彩服务出口占服务出口比重,0至1小数,derived,博彩服务出口 / 服务出口；不是百分数
+reexport_share_goods_exports,再出口占商品出口比重,0至1小数,derived,再出口 / 商品出口合计
+covid_2020_2022,2020至2022疫情时期分析标记,0或1,derived,2020Q1至2022Q4为1，其余为0；仅为分析设定，非完整政策日期
+quarter_number,季度序号,1至4,derived,由quarter季度键提取
+core_complete,核心变量完整性标记,True或False,derived,只检查hpi、本地产品出口、再出口、进口、博彩服务出口和旅客

@@ -1,22 +1,52 @@
-# CISC7204 — Assignments 01 & 02: Data Science Portfolio
+# CISC7204 — Coursework and Data Science Portfolio
 
 **Student:** ZHU QINYI
 **Student ID:** MC64890
 **Email:** MC64890@um.edu.mo
-**Course:** CISC7204
-**Repository:** `CISC7204-MC64890-2026GitHub`
+**Course:** CISC7204 — Data Science and Data Visualization (Class C)
 
----
+This repository holds the coursework and portfolio material for CISC7204: the ten weekly
+suggested exercises, both assignments, and the Team 02 semester project.
 
-## Assignments
-
-| Assignment | Folder | Scope |
+| Component | Folder | Notes |
 |---|---|---|
-| Assignment 01 | [`cisc7204-Assgn01-2026-MC64890/`](cisc7204-Assgn01-2026-MC64890) | Modules 01–06: data acquisition, wrangling, EDA, model development, model evaluation |
-| Assignment 02 | [`cisc7204-Assgn02-2026-MC64890/`](cisc7204-Assgn02-2026-MC64890) | Modules 01–05: pandas, plotting, advanced visualisation, Plotly/Dash, final project |
+| Assignment 01 — Data Science Portfolio | [`cisc7204-Assgn01-2026-MC64890/`](cisc7204-Assgn01-2026-MC64890) | Modules 01–06: acquisition, wrangling, EDA, model development and evaluation |
+| Assignment 02 — Data Visualisation Portfolio | [`cisc7204-Assgn02-2026-MC64890/`](cisc7204-Assgn02-2026-MC64890) | Modules 01–05: pandas, plotting, advanced visualisation, Plotly and Dash |
+| Suggested Exercises 01–10 | [`suggested-exercises/`](suggested-exercises) | Weekly lab work, weeks 01–10, with notebooks and screenshots |
+| Semester Project (Team 02) | [`semester-project/`](semester-project) | Final project archive: Macao trade structure and residential property prices |
 
-Each assignment folder is organised by module. Each module holds its Jupyter notebooks and a
-`screenshot/` folder with the code and output capture for every question and section.
+## Portfolio links
+
+- **Portfolio website:** https://zhu-qinyi.github.io/data-science-portfolio/
+- **Featured project repository:** https://github.com/ZHU-QINYI/data-science-project
+- **Semester project archive:** [`semester-project/`](semester-project) — README, codebook, executed notebook, data and figures
+
+## Suggested exercises
+
+| Week | Folder | Focus |
+|---|---|---|
+| 01 | [`cisc7204-sugex01-MC64890/`](suggested-exercises/cisc7204-sugex01-MC64890) | Python environment and first scripts |
+| 02 | [`cisc7204-sugex02-MC64890/`](suggested-exercises/cisc7204-sugex02-MC64890) | Python fundamentals: types, containers, control flow, classes, files, NumPy |
+| 03 | [`cisc7204-sugex03-MC64890/`](suggested-exercises/cisc7204-sugex03-MC64890) | NumPy descriptive statistics |
+| 04 | [`cisc7204-sugex04-MC64890/`](suggested-exercises/cisc7204-sugex04-MC64890) | pandas: loading, summary statistics, `loc`/`iloc`, filtering, pivot tables |
+| 05 | [`cisc7204-sugex05-MC64890/`](suggested-exercises/cisc7204-sugex05-MC64890) | Exploratory data analysis on five datasets |
+| 06 | [`cisc7204-sugex06-MC64890/`](suggested-exercises/cisc7204-sugex06-MC64890) | Matplotlib: chart catalogue, subplots, GridSpec, radar chart, image grids |
+| 07 | [`cisc7204-sugex07-MC64890/`](suggested-exercises/cisc7204-sugex07-MC64890) | seaborn and advanced charts: heatmaps, melt/pivot, violin, treemap, FacetGrid |
+| 08 | [`cisc7204-sugex08-MC64890/`](suggested-exercises/cisc7204-sugex08-MC64890) | Geospatial visualisation: dot density, Voronoi, choropleths, custom layers |
+| 09 | [`cisc7204-sugex09-MC64890/`](suggested-exercises/cisc7204-sugex09-MC64890) | Bokeh: plotting and models interfaces, widgets, tabs, linked plots |
+| 10 | [`cisc7204-sugex10-MC64890/`](suggested-exercises/cisc7204-sugex10-MC64890) | Statistics: descriptive statistics, normal distribution, CLT and CIs, hypothesis testing, p-hacking |
+
+## Semester project — Team 02
+
+**Title:** Trade Structure and Residential Property Prices in Macao
+**Team:** Ao Liyuan, Wang Liyuan, Xu Xiaoyan, Huang Duanfu, Zhu Qinyi, Lu Mengjie
+
+The project asks which indicators — goods trade, gaming service exports or visitor arrivals —
+show more stable contemporaneous and lead–lag associations with residential property prices,
+and whether correlations in levels survive differencing. The archive in
+[`semester-project/`](semester-project) contains the README, codebook, executed notebook
+(60 cells, 25 code), the raw and derived data, eleven figures and the notebook's markdown
+reviews of the storytelling visuals against Alberto Cairo's five qualities.
 
 ---
 
@@ -136,19 +166,23 @@ python dash_basics.py     # then open http://127.0.0.1:8050
 CISC7204-MC64890-2026GitHub/
 ├── README.md
 ├── .gitignore
-├── cisc7204-Assgn01-2026-MC64890/
+├── cisc7204-Assgn01-2026-MC64890/        # Assignment 01 — modules 01–06
 │   ├── module01/ … module06/
-│   │   ├── *.ipynb                    # lab notebooks
-│   │   ├── *.csv / *.db               # datasets used by the notebooks
-│   │   └── screenshot/                # code + output captures per question
-└── cisc7204-Assgn02-2026-MC64890/
-    ├── module01/
-    │   ├── *.ipynb
-    │   └── Screen shot/               # code + output captures per question
-    ├── module02/
-    ├── module03/
-    ├── module04/                      # notebooks + Dash applications
-    └── module05/                      # final project notebooks + Dash applications
+│   │   ├── *.ipynb
+│   │   ├── *.csv / *.db
+│   │   └── screenshot/
+├── cisc7204-Assgn02-2026-MC64890/        # Assignment 02 — modules 01–05
+│   ├── module01/ … module05/             # notebooks, screenshots, Dash applications
+├── suggested-exercises/                  # weekly suggested exercises 01–10
+│   ├── cisc7204-sugex01-MC64890/ … cisc7204-sugex10-MC64890/
+│   └── README.md
+└── semester-project/                     # Team 02 final project archive
+    ├── README.md
+    ├── CODEBOOK.md
+    ├── CISC7204_Macao_Trade_Property_Project_English.ipynb
+    ├── data/
+    ├── outputs/
+    └── requirements.txt
 ```
 
 ---

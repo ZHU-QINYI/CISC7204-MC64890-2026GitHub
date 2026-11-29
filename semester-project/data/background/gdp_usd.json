@@ -1,0 +1,1073 @@
+{
+  "url": "https://api.worldbank.org/v2/country/MAC/indicator/NY.GDP.MKTP.CD?format=json&per_page=100",
+  "retrieved_utc": "2026-11-03T13:25:50.196991+00:00",
+  "source": "World Bank API / WDI, not a WITS bulk download",
+  "response": [
+    {
+      "page": 1,
+      "pages": 1,
+      "per_page": 100,
+      "total": 66,
+      "sourceid": "2",
+      "lastupdated": "2026-10-08"
+    },
+    [
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2025",
+        "value": 52061007670.169,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2024",
+        "value": 49467258923.3244,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2023",
+        "value": 45626467279.891,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2022",
+        "value": 24929307447.3237,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2021",
+        "value": 30633941629.3633,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2020",
+        "value": 25280064167.7333,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2019",
+        "value": 55025172016.004,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2018",
+        "value": 55076322634.344,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2017",
+        "value": 50297028370.6668,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2016",
+        "value": 44964868323.7558,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2015",
+        "value": 44940613353.1038,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2014",
+        "value": 54930501310.2956,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2013",
+        "value": 51559125350.236,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2012",
+        "value": 43193350975.6862,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2011",
+        "value": 36848881944.6939,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2010",
+        "value": 28244172833.6035,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2009",
+        "value": 21589540350.7115,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2008",
+        "value": 21027018332.6663,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2007",
+        "value": 18439981612.4086,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2006",
+        "value": 14874098691.9082,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2005",
+        "value": 12160056122.3757,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2004",
+        "value": 10643253553.184,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2003",
+        "value": 8246479565.94248,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2002",
+        "value": 7371692774.43404,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2001",
+        "value": 6860272608.45211,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2000",
+        "value": 6773944355.1502,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1999",
+        "value": 6547169929.36554,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1998",
+        "value": 6796914861.6572,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1997",
+        "value": 7267570892.70211,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1996",
+        "value": 7176892950.39164,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1995",
+        "value": 7046147736.91671,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1994",
+        "value": 6311207779.92441,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1993",
+        "value": 5665606114.80317,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1992",
+        "value": 4914365189.04984,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1991",
+        "value": 3765249711.09098,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1990",
+        "value": 3246481233.24397,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1989",
+        "value": 2705665492.01675,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1988",
+        "value": 2288761822.51257,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1987",
+        "value": 1957724829.35921,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1986",
+        "value": 1532105070.18581,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1985",
+        "value": 1362072159.94515,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1984",
+        "value": 1304361353.27024,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1983",
+        "value": 1133013235.10045,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1982",
+        "value": 1142497718.77916,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1981",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1980",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1979",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1978",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1977",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1976",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1975",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1974",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1973",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1972",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1971",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1970",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1969",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1968",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1967",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1966",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1965",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1964",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1963",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1962",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1961",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "NY.GDP.MKTP.CD",
+          "value": "GDP (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1960",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      }
+    ]
+  ]
+}

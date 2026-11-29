@@ -1,0 +1,7 @@
+﻿model,train_CV_MSE,best_params
+AR1,7.1270590796982445,{}
+Scaled Ridge,11.702591699330897,"{""model__alpha"": 177.82794100389228}"
+Training mean,12.919626305756182,{}
+Polynomial2 Ridge,13.454486820468688,"{""model__alpha"": 1000.0}"
+Multiple linear,38.21375417508106,{}
+Simple gaming,81.23766323120529,{}

@@ -1,0 +1,227 @@
+{
+  "records": [
+    {
+      "key": "indicator_50131",
+      "method": "getIndicatorByID",
+      "params": {
+        "iIndicatorID": 50131,
+        "vLanguageType": "English"
+      },
+      "attempted_utc": "2026-11-10T10:52:39.300171+00:00",
+      "url": "https://www.dsec.gov.mo/TimeSeriesDatabase.asmx/getIndicatorByID?iIndicatorID=50131&vLanguageType=English",
+      "http_status": 200,
+      "response_file": "data/provenance/indicator_50131.xml",
+      "response_sha256": "ecc010548f85532e337afb10cd0f89fdca8f812397dbffd54db0707511ca0465",
+      "status": "parsed_metadata",
+      "indicators": [
+        {
+          "IndicatorID": "50131",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Domestic exports -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "indicator_50136",
+      "method": "getIndicatorByID",
+      "params": {
+        "iIndicatorID": 50136,
+        "vLanguageType": "English"
+      },
+      "attempted_utc": "2026-11-10T10:52:39.300171+00:00",
+      "url": "https://www.dsec.gov.mo/TimeSeriesDatabase.asmx/getIndicatorByID?iIndicatorID=50136&vLanguageType=English",
+      "http_status": 200,
+      "response_file": "data/provenance/indicator_50136.xml",
+      "response_sha256": "0fbe01bf40720a3bf035a395da83401c999a8f3a0dc874fe9a0dfc1ecaab5289",
+      "status": "parsed_metadata",
+      "indicators": [
+        {
+          "IndicatorID": "50136",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Re-exports -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "indicator_2116",
+      "method": "getIndicatorByID",
+      "params": {
+        "iIndicatorID": 2116,
+        "vLanguageType": "English"
+      },
+      "attempted_utc": "2026-11-10T10:52:39.301171+00:00",
+      "url": "https://www.dsec.gov.mo/TimeSeriesDatabase.asmx/getIndicatorByID?iIndicatorID=2116&vLanguageType=English",
+      "http_status": 200,
+      "response_file": "data/provenance/indicator_2116.xml",
+      "response_sha256": "d3088380c26738ccc52119b612cf883a697330fbb0dbb62ae36482b05e7a312c",
+      "status": "parsed_metadata",
+      "indicators": [
+        {
+          "IndicatorID": "2116",
+          "Description": "Total imports of goods",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- All countries / territories -- Total imports of goods",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "search_mode_entry",
+      "method": "getIndicatorID",
+      "params": {
+        "strIndicatorDescription": "Mode of entry",
+        "vLanguageType": "English"
+      },
+      "attempted_utc": "2026-11-10T10:52:40.045433+00:00",
+      "url": "https://www.dsec.gov.mo/TimeSeriesDatabase.asmx/getIndicatorID?strIndicatorDescription=Mode+of+entry&vLanguageType=English",
+      "http_status": 200,
+      "response_file": "data/provenance/search_mode_entry.xml",
+      "response_sha256": "ebeced67e46c33a61771e56a0fd2c35b5957b4e118664c8a02117d2742a98920",
+      "status": "no_indicator_returned",
+      "indicators": []
+    },
+    {
+      "key": "search_arrivals",
+      "method": "getIndicatorID",
+      "params": {
+        "strIndicatorDescription": "Arrivals",
+        "vLanguageType": "English"
+      },
+      "attempted_utc": "2026-11-10T10:52:40.046952+00:00",
+      "url": "https://www.dsec.gov.mo/TimeSeriesDatabase.asmx/getIndicatorID?strIndicatorDescription=Arrivals&vLanguageType=English",
+      "http_status": 200,
+      "response_file": "data/provenance/search_arrivals.xml",
+      "response_sha256": "67034ee3e57c95118b4a2e087040da94a38251d9baf43d9e03d117c9a0a0b0cb",
+      "status": "parsed_metadata",
+      "indicators": [
+        {
+          "IndicatorID": "9027",
+          "Description": "New arrivals from Chinese mainland with one-way permit",
+          "HierarchicalDescription": "Demographic -- Migration -- New arrivals from Chinese mainland with one-way permit",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "1985",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "14168",
+          "Description": "Visitor arrivals from Chinese mainland travelling under the Individual Visit Scheme",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Visitors -- Visitor Arrivals -- Number of visitors in and after 2008 -- Visitors -- Visitor arrivals from Chinese mainland travelling under the Individual Visit Scheme",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2008",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "65630",
+          "Description": "Visitor arrivals from Chinese mainland travelling under the Individual Visit Scheme",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Visitors -- Visitor Arrivals -- Number of visitors in and after 2008 -- Same-day Visitors -- Visitor arrivals from Chinese mainland travelling under the Individual Visit Scheme",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2010",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "65642",
+          "Description": "Visitor arrivals from Chinese mainland travelling under the Individual Visit Scheme",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Visitors -- Visitor Arrivals -- Number of visitors in and after 2008 -- Overnight Visitors -- Visitor arrivals from Chinese mainland travelling under the Individual Visit Scheme",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2010",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "65654",
+          "Description": "Visitor arrivals from Chinese mainland travelling under the Individual Visit Scheme",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Visitors -- Visitor Departures -- Visitor arrivals from Chinese mainland travelling under the Individual Visit Scheme",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2010",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        }
+      ]
+    }
+  ]
+}

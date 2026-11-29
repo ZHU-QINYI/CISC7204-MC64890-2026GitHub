@@ -1,0 +1,1073 @@
+{
+  "url": "https://api.worldbank.org/v2/country/MAC/indicator/TX.VAL.MRCH.CD.WT?format=json&per_page=100",
+  "retrieved_utc": "2026-11-03T13:25:52.161564+00:00",
+  "source": "World Bank API / WDI, not a WITS bulk download",
+  "response": [
+    {
+      "page": 1,
+      "pages": 1,
+      "per_page": 100,
+      "total": 66,
+      "sourceid": "2",
+      "lastupdated": "2026-10-08"
+    },
+    [
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2025",
+        "value": 1734000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2024",
+        "value": 1678000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2023",
+        "value": 1654000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2022",
+        "value": 1677000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2021",
+        "value": 1620000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2020",
+        "value": 1353000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2019",
+        "value": 1586000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2018",
+        "value": 1510000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2017",
+        "value": 1406000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2016",
+        "value": 1257000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2015",
+        "value": 1339000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2014",
+        "value": 1241000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2013",
+        "value": 1138000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2012",
+        "value": 1021000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2011",
+        "value": 869000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2010",
+        "value": 870000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2009",
+        "value": 961000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2008",
+        "value": 1997000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2007",
+        "value": 2543000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2006",
+        "value": 2557000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2005",
+        "value": 2476000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2004",
+        "value": 2812000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2003",
+        "value": 2581000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2002",
+        "value": 2356000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2001",
+        "value": 2300000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2000",
+        "value": 2539000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1999",
+        "value": 2200000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1998",
+        "value": 2141000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1997",
+        "value": 2148000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1996",
+        "value": 1996000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1995",
+        "value": 1997000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1994",
+        "value": 1866000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1993",
+        "value": 1787000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1992",
+        "value": 1766000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1991",
+        "value": 1665000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1990",
+        "value": 1701000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1989",
+        "value": 1643000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1988",
+        "value": 1505000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1987",
+        "value": 1402000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1986",
+        "value": 1046000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1985",
+        "value": 906000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1984",
+        "value": 913000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1983",
+        "value": 763000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1982",
+        "value": 722000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1981",
+        "value": 686000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1980",
+        "value": 613000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1979",
+        "value": 389000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1978",
+        "value": 258000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1977",
+        "value": 219000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1976",
+        "value": 188000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1975",
+        "value": 133000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1974",
+        "value": 110000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1973",
+        "value": 100000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1972",
+        "value": 72000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1971",
+        "value": 49000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1970",
+        "value": 42000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1969",
+        "value": 37000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1968",
+        "value": 28000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1967",
+        "value": 25000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1966",
+        "value": 24000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1965",
+        "value": 21000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1964",
+        "value": 22000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1963",
+        "value": 21000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1962",
+        "value": 17000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1961",
+        "value": 14000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "TX.VAL.MRCH.CD.WT",
+          "value": "Merchandise exports (current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1960",
+        "value": 11000000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      }
+    ]
+  ]
+}

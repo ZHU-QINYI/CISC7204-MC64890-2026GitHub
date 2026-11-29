@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_c0f41f288663a1b74d35322bf0884b4f {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_c0f41f288663a1b74d35322bf0884b4f" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_c0f41f288663a1b74d35322bf0884b4f = L.map(
+                "map_c0f41f288663a1b74d35322bf0884b4f",
+                {
+                    center: [22.1987, 113.5439],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 12,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_d21aaea96d795509a42fd17bc4570073 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_d21aaea96d795509a42fd17bc4570073.addTo(map_c0f41f288663a1b74d35322bf0884b4f);
+        
+    
+            var marker_cf6754c277ef5c8626f0ddde39630ded = L.marker(
+                [22.1987, 113.5439],
+                {
+}
+            ).addTo(map_c0f41f288663a1b74d35322bf0884b4f);
+        
+    
+            var icon_f25821b587d895da3a650f74d2b9cb33 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkblue",
+  "iconColor": "white",
+  "icon": "home",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_67887ca6e18f8fe7ab8fc1aa5459c40e = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_f6da283db52b0178f0b64fc00a4fe8f3 = $(`<div id="html_f6da283db52b0178f0b64fc00a4fe8f3" style="width: 100.0%; height: 100.0%;"><b>Macao SAR - 2026Q2</b><br>Residential price index (2011=100): 192.4<br>Goods exports (MOP million): 4,038.02<br>Gaming service exports (MOP million): 48,167<br>Visitor arrivals (visits): 9,730,542</div>`)[0];
+                popup_67887ca6e18f8fe7ab8fc1aa5459c40e.setContent(html_f6da283db52b0178f0b64fc00a4fe8f3);
+            
+        
+
+        marker_cf6754c277ef5c8626f0ddde39630ded.bindPopup(popup_67887ca6e18f8fe7ab8fc1aa5459c40e)
+        ;
+
+        
+    
+    
+            marker_cf6754c277ef5c8626f0ddde39630ded.bindTooltip(
+                `<div>
+                     Macao SAR - click for latest indicators
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_cf6754c277ef5c8626f0ddde39630ded.setIcon(icon_f25821b587d895da3a650f74d2b9cb33);
+            
+    
+            var circle_marker_61f0cf1023ae2e5d7ddb9e1aba4d5f36 = L.circleMarker(
+                [22.1987, 113.5439],
+                {"bubblingMouseEvents": true, "color": "#D76B48", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D76B48", "fillOpacity": 0.25, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14, "stroke": true, "weight": 3}
+            ).addTo(map_c0f41f288663a1b74d35322bf0884b4f);
+        
+    
+        var popup_52f1295348098e1da8dba50b98e757f8 = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_95e0ce89c0660c91e885c4df462e89be = $(`<div id="html_95e0ce89c0660c91e885c4df462e89be" style="width: 100.0%; height: 100.0%;">Whole-territory aggregate (2026Q2)</div>`)[0];
+                popup_52f1295348098e1da8dba50b98e757f8.setContent(html_95e0ce89c0660c91e885c4df462e89be);
+            
+        
+
+        circle_marker_61f0cf1023ae2e5d7ddb9e1aba4d5f36.bindPopup(popup_52f1295348098e1da8dba50b98e757f8)
+        ;
+
+        
+    
+</script>
+</html>

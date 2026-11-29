@@ -1,0 +1,80 @@
+{
+  "input_files_matching_archive": 9,
+  "analysis_hpi.csv": {
+    "quarters": 62,
+    "fields_excluding_key": 27,
+    "matches_reference": true
+  },
+  "analysis_price.csv": {
+    "quarters": 66,
+    "fields_excluding_key": 27,
+    "matches_reference": true
+  },
+  "notebook": {
+    "cells": 47,
+    "executed_code_cells": 22,
+    "error_outputs": 0
+  },
+  "intercept_vif_version_difference": {
+    "archive": 1,
+    "review": 4.36104050540147,
+    "predictor_vifs_compared": true
+  },
+  "archive_tables_reproduced": [
+    "adf_results.csv",
+    "analysis_hpi.csv",
+    "analysis_price.csv",
+    "annual_summary.csv",
+    "correlation_comparison.csv",
+    "coverage.csv",
+    "cross_correlations.csv",
+    "data_dictionary.csv",
+    "descriptive_statistics.csv",
+    "HAC_association_coefficients.csv",
+    "period_correlations.csv",
+    "prewhitening_diagnostics.csv",
+    "quarterly_aligned.csv",
+    "quarterly_log_changes.csv",
+    "reference_checks.csv",
+    "regression_diagnostics.csv",
+    "research_question_summary.csv",
+    "sensitivity_correlations.csv",
+    "temporal_holdout_metrics.csv",
+    "temporal_holdout_predictions.csv",
+    "time_series_cv_folds.csv",
+    "training_cv_model_selection.csv",
+    "variance_inflation_factors.csv",
+    "world_bank_annual_background.csv"
+  ],
+  "independently_recomputed_holdout_models": 7,
+  "independently_recomputed_change_ccf_points": 27,
+  "dash_callback_proxies": [
+    "goods_exports",
+    "gaming_exports",
+    "visitors"
+  ],
+  "figures": [
+    "core_01_trends_and_structure.png",
+    "core_02_levels_vs_changes.png",
+    "core_03_cross_correlations.png",
+    "core_04_period_scatter.png",
+    "core_05_regression_diagnostics.png",
+    "core_06_temporal_evaluation.png",
+    "supp_01_coverage.png",
+    "supp_02_world_bank_background.png",
+    "supp_03_distributions_and_groupby.png",
+    "supp_04_sensitivity_heatmap.png",
+    "supp_05_service_composition_waffle.png"
+  ],
+  "known_open_items": [
+    "DSEC trade and visitor-series IDs and full revision vintages were not supplied.",
+    "2011 annual residential transaction value differs by MOP 3 million from the sum of months.",
+    "WDI results use archived responses. The package does not re-fetch them.",
+    "Final team report, deck and submission approval are outside this handover."
+  ],
+  "html_preview": {
+    "offline_plotly_iframe": true,
+    "offline_dropdown_to_visitors": true,
+    "folium_popup_index": 192.4
+  }
+}

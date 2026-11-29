@@ -1,0 +1,1073 @@
+{
+  "url": "https://api.worldbank.org/v2/country/MAC/indicator/BX.GSR.NFSV.CD?format=json&per_page=100",
+  "retrieved_utc": "2026-11-03T13:25:48.354812+00:00",
+  "source": "World Bank API / WDI, not a WITS bulk download",
+  "response": [
+    {
+      "page": 1,
+      "pages": 1,
+      "per_page": 100,
+      "total": 66,
+      "sourceid": "2",
+      "lastupdated": "2026-10-08"
+    },
+    [
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2025",
+        "value": 43563454180.2865,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2024",
+        "value": 40932787561.3132,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2023",
+        "value": 36649777587.4913,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2022",
+        "value": 13263627575.3338,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2021",
+        "value": 18670439541.5207,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2020",
+        "value": 11348368388.4575,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2019",
+        "value": 43621185660.3475,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2018",
+        "value": 43662503138.6086,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2017",
+        "value": 38816855705.8191,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2016",
+        "value": 32990403017.1439,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2015",
+        "value": 33410610660.5358,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2014",
+        "value": 45237167124.3609,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2013",
+        "value": 45231910755.5919,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2012",
+        "value": 37808334910.5309,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2011",
+        "value": 32228697507.4318,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2010",
+        "value": 23717368344.9682,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2009",
+        "value": 15915857487.1331,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2008",
+        "value": 14710736961.7291,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2007",
+        "value": 12003448173.0635,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2006",
+        "value": 9125657617.54281,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2005",
+        "value": 7786942116.52624,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2004",
+        "value": 7274370091.09923,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2003",
+        "value": 5077090826.30095,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2002",
+        "value": 4519275256.42122,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2001",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "2000",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1999",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1998",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1997",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1996",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1995",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1994",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1993",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1992",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1991",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1990",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1989",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1988",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1987",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1986",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1985",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1984",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1983",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1982",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1981",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1980",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1979",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1978",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1977",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1976",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1975",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1974",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1973",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1972",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1971",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1970",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1969",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1968",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1967",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1966",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1965",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1964",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1963",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1962",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1961",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "BX.GSR.NFSV.CD",
+          "value": "Service exports (BoP, current US$)"
+        },
+        "country": {
+          "id": "MO",
+          "value": "Macao SAR, China"
+        },
+        "countryiso3code": "MAC",
+        "date": "1960",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      }
+    ]
+  ]
+}

@@ -1,0 +1,4754 @@
+{
+  "records": [
+    {
+      "key": "search_total",
+      "method": "getIndicatorID",
+      "params": {
+        "strIndicatorDescription": "Total",
+        "vLanguageType": "English"
+      },
+      "attempted_utc": "2026-11-10T10:51:25.014605+00:00",
+      "url": "https://www.dsec.gov.mo/TimeSeriesDatabase.asmx/getIndicatorID?strIndicatorDescription=Total&vLanguageType=English",
+      "http_status": 200,
+      "response_file": "data/provenance/search_total.xml",
+      "response_sha256": "cdcc3c4aa28b9140f7d69b90d366cfac5f18e43918ed1f9bd94518858ec4b55d",
+      "status": "parsed_metadata",
+      "indicators": [
+        {
+          "IndicatorID": "1066",
+          "Description": "Grand total",
+          "HierarchicalDescription": "Money -- Deposits -- Residents' deposits -- Grand total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "1991",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "1078",
+          "Description": "Grand total",
+          "HierarchicalDescription": "Money -- Credits -- Domestic credit to the private sector -- Grand total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "1991",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "1097",
+          "Description": "Total inflow",
+          "HierarchicalDescription": "National accounts -- Gross national income (GNI), at current prices -- GNI -- Net flow of external factor income -- Total inflow",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2002",
+          "MaxYear": "2024",
+          "frequencies": [
+            "Yearly"
+          ]
+        },
+        {
+          "IndicatorID": "1101",
+          "Description": "Total outflow",
+          "HierarchicalDescription": "National accounts -- Gross national income (GNI), at current prices -- GNI -- Net flow of external factor income -- Total outflow",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2002",
+          "MaxYear": "2024",
+          "frequencies": [
+            "Yearly"
+          ]
+        },
+        {
+          "IndicatorID": "1204",
+          "Description": "Total revenue of original budget",
+          "HierarchicalDescription": "Public Finance -- Public accounts -- in accordance with the classification of accounts for and prior to 2018 -- Total revenue of original budget",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2018",
+          "frequencies": [
+            "Yearly"
+          ]
+        },
+        {
+          "IndicatorID": "1205",
+          "Description": "Total expenditure of original budget",
+          "HierarchicalDescription": "Public Finance -- Public accounts -- in accordance with the classification of accounts for and prior to 2018 -- Total expenditure of original budget",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2018",
+          "frequencies": [
+            "Yearly"
+          ]
+        },
+        {
+          "IndicatorID": "1216",
+          "Description": "Total",
+          "HierarchicalDescription": "Tourism and services -- Gaming -- Gross gaming revenue -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2002",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "1510",
+          "Description": "Total",
+          "HierarchicalDescription": "National accounts -- Chain volume measures of gross value added of principal economic activities in chained (2023) dollars (measured as gross value added at basic prices) -- Secondary sector -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "false",
+          "PPD": "false",
+          "MinYear": "2008",
+          "MaxYear": "2024",
+          "frequencies": [
+            "Yearly"
+          ]
+        },
+        {
+          "IndicatorID": "1516",
+          "Description": "Total",
+          "HierarchicalDescription": "National accounts -- Chain volume measures of gross value added of principal economic activities in chained (2023) dollars (measured as gross value added at basic prices) -- Tertiary sector -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "false",
+          "PPD": "false",
+          "MinYear": "2008",
+          "MaxYear": "2024",
+          "frequencies": [
+            "Yearly"
+          ]
+        },
+        {
+          "IndicatorID": "2004",
+          "Description": "Total exports of goods",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of exports by country / territory of destination -- All countries / territories -- Total exports of goods",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2006",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of exports by country / territory of destination -- All countries / territories -- Garments -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2014",
+          "Description": "Total exports of goods",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of exports by country / territory of destination -- Europe -- European Union -- Total -- Total exports of goods",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2016",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of exports by country / territory of destination -- Europe -- European Union -- Total -- Garments -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2023",
+          "Description": "Total exports of goods",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of exports by country / territory of destination -- Europe -- European Union -- Germany -- Total exports of goods",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2025",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of exports by country / territory of destination -- Europe -- European Union -- Germany -- Garments -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2032",
+          "Description": "Total exports of goods",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of exports by country / territory of destination -- Europe -- UK -- Total exports of goods",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2034",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of exports by country / territory of destination -- Europe -- UK -- Garments -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2041",
+          "Description": "Total exports of goods",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of exports by country / territory of destination -- Europe -- European Union -- France -- Total exports of goods",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2043",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of exports by country / territory of destination -- Europe -- European Union -- France -- Garments -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2051",
+          "Description": "Total exports of goods",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of exports by country / territory of destination -- Americas -- Total -- Total exports of goods",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2053",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of exports by country / territory of destination -- Americas -- Total -- Garments -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2060",
+          "Description": "Total exports of goods",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of exports by country / territory of destination -- Americas -- USA -- Total exports of goods",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2062",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of exports by country / territory of destination -- Americas -- USA -- Garments -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2070",
+          "Description": "Total exports of goods",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of exports by country / territory of destination -- Asia -- Total -- Total exports of goods",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2072",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of exports by country / territory of destination -- Asia -- Total -- Garments -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2079",
+          "Description": "Total exports of goods",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of exports by country / territory of destination -- Asia -- Chinese mainland -- Total exports of goods",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2081",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of exports by country / territory of destination -- Asia -- Chinese mainland -- Garments -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2088",
+          "Description": "Total exports of goods",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of exports by country / territory of destination -- Asia -- Hong Kong Special Administrative Region -- Total exports of goods",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2090",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of exports by country / territory of destination -- Asia -- Hong Kong Special Administrative Region -- Garments -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2097",
+          "Description": "Total exports of goods",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of exports by country / territory of destination -- Asia -- Taiwan Region -- Total exports of goods",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2099",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of exports by country / territory of destination -- Asia -- Taiwan Region -- Garments -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2106",
+          "Description": "Total exports of goods",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of exports by country / territory of destination -- Asia -- Japan -- Total exports of goods",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2108",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of exports by country / territory of destination -- Asia -- Japan -- Garments -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2116",
+          "Description": "Total imports of goods",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- All countries / territories -- Total imports of goods",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2118",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- All countries / territories -- Consumer goods -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2124",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- All countries / territories -- Raw materials and semi-manufactures -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2132",
+          "Description": "Total imports of goods",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Europe -- European Union -- Total -- Total imports of goods",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2134",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Europe -- European Union -- Total -- Consumer goods -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2140",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Europe -- European Union -- Total -- Raw materials and semi-manufactures -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2147",
+          "Description": "Total imports of goods",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Europe -- European Union -- Germany -- Total imports of goods",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2149",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Europe -- European Union -- Germany -- Consumer goods -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2155",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Europe -- European Union -- Germany -- Raw materials and semi-manufactures -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2162",
+          "Description": "Total imports of goods",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Europe -- UK -- Total imports of goods",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2164",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Europe -- UK -- Consumer goods -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2170",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Europe -- UK -- Raw materials and semi-manufactures -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2177",
+          "Description": "Total imports of goods",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Europe -- European Union -- France -- Total imports of goods",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2179",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Europe -- European Union -- France -- Consumer goods -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2185",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Europe -- European Union -- France -- Raw materials and semi-manufactures -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2193",
+          "Description": "Total imports of goods",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Americas -- Total -- Total imports of goods",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2195",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Americas -- Total -- Consumer goods -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2201",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Americas -- Total -- Raw materials and semi-manufactures -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2208",
+          "Description": "Total imports of goods",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Americas -- USA -- Total imports of goods",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2210",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Americas -- USA -- Consumer goods -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2216",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Americas -- USA -- Raw materials and semi-manufactures -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2224",
+          "Description": "Total imports of goods",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Asia -- Total -- Total imports of goods",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2226",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Asia -- Total -- Consumer goods -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2232",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Asia -- Total -- Raw materials and semi-manufactures -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2239",
+          "Description": "Total imports of goods",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Asia -- Chinese mainland -- Total imports of goods",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2241",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Asia -- Chinese mainland -- Consumer goods -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2247",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Asia -- Chinese mainland -- Raw materials and semi-manufactures -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2254",
+          "Description": "Total imports of goods",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Asia -- Hong Kong Special Administrative Region -- Total imports of goods",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2256",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Asia -- Hong Kong Special Administrative Region -- Consumer goods -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2262",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Asia -- Hong Kong Special Administrative Region -- Raw materials and semi-manufactures -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2269",
+          "Description": "Total imports of goods",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Asia -- Taiwan Region -- Total imports of goods",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2271",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Asia -- Taiwan Region -- Consumer goods -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2277",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Asia -- Taiwan Region -- Raw materials and semi-manufactures -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2284",
+          "Description": "Total imports of goods",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Asia -- Japan -- Total imports of goods",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2286",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Asia -- Japan -- Consumer goods -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2292",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Asia -- Japan -- Raw materials and semi-manufactures -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2301",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Balance of trade -- Europe -- European Union -- Total",
+          "Val": "true",
+          "SPV": "false",
+          "PPV": "false",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2306",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Balance of trade -- Americas -- Total",
+          "Val": "true",
+          "SPV": "false",
+          "PPV": "false",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2309",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Balance of trade -- Asia -- Total",
+          "Val": "true",
+          "SPV": "false",
+          "PPV": "false",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2340",
+          "Description": "Total exports of goods",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of exports by country / territory of destination -- Europe -- European Union -- Italy -- Total exports of goods",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2342",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of exports by country / territory of destination -- Europe -- European Union -- Italy -- Garments -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2406",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Europe -- European Union -- Italy -- Consumer goods -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2414",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Europe -- European Union -- Italy -- Raw materials and semi-manufactures -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2620",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Europe -- Total -- Consumer goods -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2629",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Europe -- Total -- Raw materials and semi-manufactures -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2634",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Europe -- Total -- Capital goods -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "4026",
+          "Description": "Total",
+          "HierarchicalDescription": "Company Statistics -- Newly incorporated companies -- Capital by industry -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2001",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "5048",
+          "Description": "Total",
+          "HierarchicalDescription": "Construction and real estate transaction -- Building units transacted -- Number -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "1980",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "5049",
+          "Description": "Total",
+          "HierarchicalDescription": "Construction and real estate transaction -- Building units transacted -- Value -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "1984",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "5297",
+          "Description": "Total",
+          "HierarchicalDescription": "Construction and real estate transaction -- Building units transacted -- Purchase and sale of building units by buyer's status -- Resident -- Number -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2009",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "5302",
+          "Description": "Total",
+          "HierarchicalDescription": "Construction and real estate transaction -- Building units transacted -- Purchase and sale of building units by buyer's status -- Resident -- Value -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2009",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "5308",
+          "Description": "Total",
+          "HierarchicalDescription": "Construction and real estate transaction -- Building units transacted -- Purchase and sale of building units by buyer's status -- Non-resident -- Number -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2009",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "5313",
+          "Description": "Total",
+          "HierarchicalDescription": "Construction and real estate transaction -- Building units transacted -- Purchase and sale of building units by buyer's status -- Non-resident -- Value -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2009",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "5320",
+          "Description": "Total",
+          "HierarchicalDescription": "Construction and real estate transaction -- Building units transacted -- Purchase and sale of building units by seller's status -- Resident -- Number -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2009",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "5325",
+          "Description": "Total",
+          "HierarchicalDescription": "Construction and real estate transaction -- Building units transacted -- Purchase and sale of building units by seller's status -- Resident -- Value -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2009",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "5331",
+          "Description": "Total",
+          "HierarchicalDescription": "Construction and real estate transaction -- Building units transacted -- Purchase and sale of building units by seller's status -- Non-resident -- Number -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2009",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "5336",
+          "Description": "Total",
+          "HierarchicalDescription": "Construction and real estate transaction -- Building units transacted -- Purchase and sale of building units by seller's status -- Non-resident -- Value -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2009",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "7002",
+          "Description": "Total",
+          "HierarchicalDescription": "Distributive trade and price -- Retail sales -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "8502",
+          "Description": "Total no. of outlet",
+          "HierarchicalDescription": "Distributive trade and price -- Wholesale & Retail Survey -- Total no. of outlet",
+          "Val": "true",
+          "SPV": "false",
+          "PPV": "false",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "1998",
+          "MaxYear": "2011",
+          "frequencies": [
+            "Yearly"
+          ]
+        },
+        {
+          "IndicatorID": "8506",
+          "Description": "Rate of change of total no. of outlet",
+          "HierarchicalDescription": "Distributive trade and price -- Wholesale & Retail Survey -- Rate of change of total no. of outlet",
+          "Val": "true",
+          "SPV": "false",
+          "PPV": "false",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "1998",
+          "MaxYear": "2011",
+          "frequencies": [
+            "Yearly"
+          ]
+        },
+        {
+          "IndicatorID": "8508",
+          "Description": "Total no. of establishments & stalls",
+          "HierarchicalDescription": "Distributive trade and price -- Wholesale & Retail Survey -- Wholesale & Retail -- Total -- Total no. of establishments & stalls",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "1998",
+          "MaxYear": "2025",
+          "frequencies": [
+            "Yearly"
+          ]
+        },
+        {
+          "IndicatorID": "8516",
+          "Description": "Total no. of establishments",
+          "HierarchicalDescription": "Distributive trade and price -- Wholesale & Retail Survey -- Sales of motor vehicles & automotive fuel -- Total no. of establishments",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "1998",
+          "MaxYear": "2025",
+          "frequencies": [
+            "Yearly"
+          ]
+        },
+        {
+          "IndicatorID": "8525",
+          "Description": "Total no. of establishments",
+          "HierarchicalDescription": "Distributive trade and price -- Wholesale & Retail Survey -- Wholesale trade -- Establishments -- Total no. of establishments",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "1998",
+          "MaxYear": "2025",
+          "frequencies": [
+            "Yearly"
+          ]
+        },
+        {
+          "IndicatorID": "8533",
+          "Description": "Total no. of stalls",
+          "HierarchicalDescription": "Distributive trade and price -- Wholesale & Retail Survey -- Wholesale trade -- Market stalls -- Total no. of stalls",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "1998",
+          "MaxYear": "2025",
+          "frequencies": [
+            "Yearly"
+          ]
+        },
+        {
+          "IndicatorID": "8542",
+          "Description": "Total no. of establishments",
+          "HierarchicalDescription": "Distributive trade and price -- Wholesale & Retail Survey -- Retail trade -- Establishments -- Total no. of establishments",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "1998",
+          "MaxYear": "2025",
+          "frequencies": [
+            "Yearly"
+          ]
+        },
+        {
+          "IndicatorID": "8550",
+          "Description": "Total no. of stalls",
+          "HierarchicalDescription": "Distributive trade and price -- Wholesale & Retail Survey -- Retail trade -- Fixed stalls on the street -- Total no. of stalls",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "1998",
+          "MaxYear": "2025",
+          "frequencies": [
+            "Yearly"
+          ]
+        },
+        {
+          "IndicatorID": "8558",
+          "Description": "Total no. of stalls",
+          "HierarchicalDescription": "Distributive trade and price -- Wholesale & Retail Survey -- Retail trade -- Market stalls -- Total no. of stalls",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "1998",
+          "MaxYear": "2025",
+          "frequencies": [
+            "Yearly"
+          ]
+        },
+        {
+          "IndicatorID": "8566",
+          "Description": "Total no. of establishments & stalls",
+          "HierarchicalDescription": "Distributive trade and price -- Wholesale & Retail Survey -- Wholesale trade -- Total -- Total no. of establishments & stalls",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "1998",
+          "MaxYear": "2025",
+          "frequencies": [
+            "Yearly"
+          ]
+        },
+        {
+          "IndicatorID": "8574",
+          "Description": "Total no. of establishments & stalls",
+          "HierarchicalDescription": "Distributive trade and price -- Wholesale & Retail Survey -- Retail trade -- Total -- Total no. of establishments & stalls",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "1998",
+          "MaxYear": "2025",
+          "frequencies": [
+            "Yearly"
+          ]
+        },
+        {
+          "IndicatorID": "8583",
+          "Description": "Total no. of establishments",
+          "HierarchicalDescription": "Distributive trade and price -- Wholesale & Retail Survey -- Wholesale & Retail -- Establishments -- Total no. of establishments",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "1998",
+          "MaxYear": "2025",
+          "frequencies": [
+            "Yearly"
+          ]
+        },
+        {
+          "IndicatorID": "8591",
+          "Description": "Total no. of stalls",
+          "HierarchicalDescription": "Distributive trade and price -- Wholesale & Retail Survey -- Wholesale & Retail -- Market stalls -- Total no. of stalls",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "1998",
+          "MaxYear": "2025",
+          "frequencies": [
+            "Yearly"
+          ]
+        },
+        {
+          "IndicatorID": "8599",
+          "Description": "Total no. of stalls",
+          "HierarchicalDescription": "Distributive trade and price -- Wholesale & Retail Survey -- Wholesale & Retail -- Fixed stalls on the street -- Total no. of stalls",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "1998",
+          "MaxYear": "2025",
+          "frequencies": [
+            "Yearly"
+          ]
+        },
+        {
+          "IndicatorID": "9029",
+          "Description": "Total fertility rate",
+          "HierarchicalDescription": "Demographic -- Total fertility rate",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2001",
+          "MaxYear": "2025",
+          "frequencies": [
+            "Yearly"
+          ]
+        },
+        {
+          "IndicatorID": "9031",
+          "Description": "Total fertility rate of local population",
+          "HierarchicalDescription": "Demographic -- Total fertility rate of local population",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2002",
+          "MaxYear": "2025",
+          "frequencies": [
+            "Yearly"
+          ]
+        },
+        {
+          "IndicatorID": "10021",
+          "Description": "Prisoners (Total at end of period)",
+          "HierarchicalDescription": "Justice and Crime -- Prisoners (Total at end of period)",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "1990",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "11003",
+          "Description": "Total",
+          "HierarchicalDescription": "Labour force -- Labour force participation rate (%) -- Total",
+          "Val": "true",
+          "SPV": "false",
+          "PPV": "false",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "1992",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly",
+            "ThreeConsecutiveMonths"
+          ]
+        },
+        {
+          "IndicatorID": "11007",
+          "Description": "Total",
+          "HierarchicalDescription": "Labour force -- Unemployment rate (%) -- Total",
+          "Val": "true",
+          "SPV": "false",
+          "PPV": "false",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "1992",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly",
+            "ThreeConsecutiveMonths"
+          ]
+        },
+        {
+          "IndicatorID": "11153",
+          "Description": "Total",
+          "HierarchicalDescription": "Labour force -- Labour force -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "false",
+          "PPD": "false",
+          "MinYear": "1992",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly",
+            "ThreeConsecutiveMonths"
+          ]
+        },
+        {
+          "IndicatorID": "11154",
+          "Description": "Total",
+          "HierarchicalDescription": "Labour force -- Employed population -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "false",
+          "PPD": "false",
+          "MinYear": "1992",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly",
+            "ThreeConsecutiveMonths"
+          ]
+        },
+        {
+          "IndicatorID": "11155",
+          "Description": "Total",
+          "HierarchicalDescription": "Labour force -- Unemployed population -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "false",
+          "PPD": "false",
+          "MinYear": "1992",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly",
+            "ThreeConsecutiveMonths"
+          ]
+        },
+        {
+          "IndicatorID": "11157",
+          "Description": "Total",
+          "HierarchicalDescription": "Labour force of local residents -- Unemployment rate of local residents (%) -- Total",
+          "Val": "true",
+          "SPV": "false",
+          "PPV": "false",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2008",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly",
+            "ThreeConsecutiveMonths"
+          ]
+        },
+        {
+          "IndicatorID": "11185",
+          "Description": "Total",
+          "HierarchicalDescription": "Labour force of local residents -- Labour force participation rate of local residents (%) -- Total",
+          "Val": "true",
+          "SPV": "false",
+          "PPV": "false",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2008",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly",
+            "ThreeConsecutiveMonths"
+          ]
+        },
+        {
+          "IndicatorID": "13018",
+          "Description": "Grand total",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Travel agencies -- Residents purchasing outbound services through travel agencies -- Grand total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2012",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "14018",
+          "Description": "Total",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Non-gaming spending of visitors -- Data derived from sample results -- Per-capita non-gaming spending \nof visitors -- Visitors -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "1998",
+          "MaxYear": "2010",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "14136",
+          "Description": "Total",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Non-gaming spending of visitors -- Data derived from sample results -- Per-capita non-shopping spending of visitors -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "1998",
+          "MaxYear": "2010",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "14146",
+          "Description": "Total",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Non-gaming spending of visitors -- Data derived from sample results -- Per-capita shopping\nspending of visitors -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "1998",
+          "MaxYear": "2010",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "14156",
+          "Description": "Total",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Non-gaming spending of visitors -- Data derived from sample results -- Per-diem non-gaming spending of visitors -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "1998",
+          "MaxYear": "2010",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "14211",
+          "Description": "Total",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Non-gaming spending of visitors -- Data derived by extrapolation -- Per-capita non-gaming spending \nof visitors -- Place of Residence -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2010",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "14231",
+          "Description": "Total",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Non-gaming spending of visitors -- Data derived by extrapolation -- Per-capita non-gaming spending \nof visitors -- Per-capita Spending by Major Type of Expense -- Shopping -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2010",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "14396",
+          "Description": "Total non-gaming spending of visitors",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Non-gaming spending of visitors -- Data derived by extrapolation -- Total non-gaming spending of visitors",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2010",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "14417",
+          "Description": "Total",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Non-gaming spending of visitors -- Data derived by extrapolation -- Per-capita non-gaming spending of overnight visitors -- Place of Residence -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2010",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "14433",
+          "Description": "Total",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Non-gaming spending of visitors -- Data derived by extrapolation -- Per-capita non-gaming spending of same-day visitors -- Place of Residence -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2010",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "14450",
+          "Description": "Total",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Non-gaming spending of visitors -- Data derived from sample results -- Per-capita non-gaming spending \nof visitors -- Overnight visitors -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "1998",
+          "MaxYear": "2009",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "14460",
+          "Description": "Total",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Non-gaming spending of visitors -- Data derived from sample results -- Per-capita non-gaming spending \nof visitors -- Same-day visitors -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "1998",
+          "MaxYear": "2009",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "14475",
+          "Description": "Total non-gaming spending of overnight visitors",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Non-gaming spending of visitors -- Data derived by extrapolation -- Total non-gaming spending of visitors -- Total non-gaming spending of overnight visitors",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "true",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2010",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "14476",
+          "Description": "Total non-gaming spending of same-day visitors",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Non-gaming spending of visitors -- Data derived by extrapolation -- Total non-gaming spending of visitors -- Total non-gaming spending of same-day visitors",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "true",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2010",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "15001",
+          "Description": "Total area of Macao",
+          "HierarchicalDescription": "Environment -- Total area of Macao",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "1989",
+          "MaxYear": "2025",
+          "frequencies": [
+            "Yearly"
+          ]
+        },
+        {
+          "IndicatorID": "15501",
+          "Description": "Total number of building units",
+          "HierarchicalDescription": "Construction and real estate transaction -- Total number of building units",
+          "Val": "true",
+          "SPV": "false",
+          "PPV": "false",
+          "POT": "false",
+          "SPD": "false",
+          "PPD": "false",
+          "MinYear": "2004",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Monthly"
+          ]
+        },
+        {
+          "IndicatorID": "15510",
+          "Description": "Total number of vacant units",
+          "HierarchicalDescription": "Construction and real estate transaction -- Total number of vacant units",
+          "Val": "true",
+          "SPV": "false",
+          "PPV": "false",
+          "POT": "false",
+          "SPD": "false",
+          "PPD": "false",
+          "MinYear": "2004",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Monthly"
+          ]
+        },
+        {
+          "IndicatorID": "16013",
+          "Description": "Total",
+          "HierarchicalDescription": "Direct investment -- Inward direct investment -- Total of Stock -- Industry -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2002",
+          "MaxYear": "2025",
+          "frequencies": [
+            "Yearly"
+          ]
+        },
+        {
+          "IndicatorID": "16026",
+          "Description": "Total",
+          "HierarchicalDescription": "Direct investment -- Inward direct investment -- Flows -- Industry -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2002",
+          "MaxYear": "2025",
+          "frequencies": [
+            "Yearly"
+          ]
+        },
+        {
+          "IndicatorID": "16039",
+          "Description": "Total",
+          "HierarchicalDescription": "Direct investment -- Inward direct investment -- Income -- Industry -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2002",
+          "MaxYear": "2025",
+          "frequencies": [
+            "Yearly"
+          ]
+        },
+        {
+          "IndicatorID": "16052",
+          "Description": "Total",
+          "HierarchicalDescription": "Direct investment -- Inward direct investment -- Total of Stock -- Country/territory of Direct Investors -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2002",
+          "MaxYear": "2025",
+          "frequencies": [
+            "Yearly"
+          ]
+        },
+        {
+          "IndicatorID": "16060",
+          "Description": "Total",
+          "HierarchicalDescription": "Direct investment -- Inward direct investment -- Flows -- Country/territory of Direct Investors -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2002",
+          "MaxYear": "2025",
+          "frequencies": [
+            "Yearly"
+          ]
+        },
+        {
+          "IndicatorID": "16068",
+          "Description": "Total",
+          "HierarchicalDescription": "Direct investment -- Inward direct investment -- Income -- Country/territory of Direct Investors -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2002",
+          "MaxYear": "2025",
+          "frequencies": [
+            "Yearly"
+          ]
+        },
+        {
+          "IndicatorID": "16080",
+          "Description": "Total",
+          "HierarchicalDescription": "Direct investment -- Outward direct investment -- Total of Stock -- Industry of Macao Enterprise -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2002",
+          "MaxYear": "2025",
+          "frequencies": [
+            "Yearly"
+          ]
+        },
+        {
+          "IndicatorID": "16090",
+          "Description": "Total",
+          "HierarchicalDescription": "Direct investment -- Outward direct investment -- Flows -- Industry of Macao Enterprise -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2002",
+          "MaxYear": "2025",
+          "frequencies": [
+            "Yearly"
+          ]
+        },
+        {
+          "IndicatorID": "16100",
+          "Description": "Total",
+          "HierarchicalDescription": "Direct investment -- Outward direct investment -- Income -- Industry of Macao Enterprise -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2002",
+          "MaxYear": "2025",
+          "frequencies": [
+            "Yearly"
+          ]
+        },
+        {
+          "IndicatorID": "16110",
+          "Description": "Total",
+          "HierarchicalDescription": "Direct investment -- Outward direct investment -- Total of Stock -- Outward Direct Investment Destination -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2002",
+          "MaxYear": "2025",
+          "frequencies": [
+            "Yearly"
+          ]
+        },
+        {
+          "IndicatorID": "16116",
+          "Description": "Total",
+          "HierarchicalDescription": "Direct investment -- Outward direct investment -- Flows -- Outward Direct Investment Destination -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2002",
+          "MaxYear": "2025",
+          "frequencies": [
+            "Yearly"
+          ]
+        },
+        {
+          "IndicatorID": "16122",
+          "Description": "Total",
+          "HierarchicalDescription": "Direct investment -- Outward direct investment -- Income -- Outward Direct Investment Destination -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2002",
+          "MaxYear": "2025",
+          "frequencies": [
+            "Yearly"
+          ]
+        },
+        {
+          "IndicatorID": "20001",
+          "Description": "Total",
+          "HierarchicalDescription": "Demographic -- Life expectancy at birth -- Total",
+          "Val": "true",
+          "SPV": "false",
+          "PPV": "false",
+          "POT": "false",
+          "SPD": "false",
+          "PPD": "false",
+          "MinYear": "1996",
+          "MaxYear": "2025",
+          "frequencies": [
+            "FourConsecutiveYears"
+          ]
+        },
+        {
+          "IndicatorID": "24003",
+          "Description": "Total",
+          "HierarchicalDescription": "Demographic -- Household -- Occupancy of living quarter -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2007",
+          "MaxYear": "2025",
+          "frequencies": [
+            "Yearly"
+          ]
+        },
+        {
+          "IndicatorID": "24006",
+          "Description": "Total",
+          "HierarchicalDescription": "Demographic -- Household -- Household distribution by tenure of living quarter -- Total",
+          "Val": "true",
+          "SPV": "false",
+          "PPV": "false",
+          "POT": "false",
+          "SPD": "false",
+          "PPD": "false",
+          "MinYear": "1996",
+          "MaxYear": "2021",
+          "frequencies": [
+            "Yearly"
+          ]
+        },
+        {
+          "IndicatorID": "24012",
+          "Description": "Total",
+          "HierarchicalDescription": "Demographic -- Household -- Household distribution by age of building -- Total",
+          "Val": "true",
+          "SPV": "false",
+          "PPV": "false",
+          "POT": "false",
+          "SPD": "false",
+          "PPD": "false",
+          "MinYear": "2001",
+          "MaxYear": "2006",
+          "frequencies": [
+            "Yearly"
+          ]
+        },
+        {
+          "IndicatorID": "25034",
+          "Description": "Grand total",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Hotel establishments -- No. of guests -- Grand total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "1999",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "25064",
+          "Description": "Total",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Hotel establishments -- No. of guests -- Hotels -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "1999",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "25245",
+          "Description": "Grand total",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Hotel establishments -- Average length of stay of guests -- Grand total",
+          "Val": "true",
+          "SPV": "false",
+          "PPV": "false",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "1997",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "25275",
+          "Description": "Total",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Hotel establishments -- Average length of stay of guests -- Hotels -- Total",
+          "Val": "true",
+          "SPV": "false",
+          "PPV": "false",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "1999",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "25450",
+          "Description": "Grand total",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Hotel establishments -- Cumulative average length of stay of guests -- Grand total",
+          "Val": "true",
+          "SPV": "false",
+          "PPV": "false",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "1999",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "25480",
+          "Description": "Total",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Hotel establishments -- Cumulative average length of stay of guests -- Hotels -- Total",
+          "Val": "true",
+          "SPV": "false",
+          "PPV": "false",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "1999",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "26001",
+          "Description": "Grand total",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Travel agencies -- Visitors on package tours -- Grand total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "1999",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "26191",
+          "Description": "Grand total",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Travel agencies -- Visitors on package tours -- Inbound Package Tour -- Grand total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2014",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "50000",
+          "Description": "Grand total",
+          "HierarchicalDescription": "Money -- Credits -- Sectoral distribution of domestic loans to the private sector -- Grand total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "1991",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "50031",
+          "Description": "Grand total",
+          "HierarchicalDescription": "Money -- Number of financial institutions -- Grand total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2008",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "50033",
+          "Description": "Grand total",
+          "HierarchicalDescription": "Money -- Number of financial institutions -- Banks -- Grand total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "1991",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "50073",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- All countries / territories -- Capital goods -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "50076",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Europe -- European Union -- Total -- Capital goods -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "50079",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Europe -- European Union -- Germany -- Capital goods -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "50082",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Europe -- UK -- Capital goods -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2015",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "50085",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Europe -- European Union -- France -- Capital goods -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2015",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "50088",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Europe -- European Union -- Italy -- Capital goods -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2015",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "50091",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Americas -- Total -- Capital goods -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2003",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "50094",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Americas -- USA -- Capital goods -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2003",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "50097",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Asia -- Total -- Capital goods -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2003",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "50100",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Asia -- Chinese mainland -- Capital goods -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2015",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "50103",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Asia -- Hong Kong Special Administrative Region -- Capital goods -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2015",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "50106",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Asia -- Taiwan Region -- Capital goods -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2003",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "50109",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Asia -- Japan -- Capital goods -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2015",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "50114",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Europe -- Switzerlands -- Consumer goods -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "50123",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Europe -- Switzerlands -- Raw materials and semi-manufactures -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "50128",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Europe -- Switzerlands -- Capital goods -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "50131",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Domestic exports -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "50136",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Re-exports -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "55051",
+          "Description": "Total",
+          "HierarchicalDescription": "Labour force of local residents -- Resident labour force -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "false",
+          "PPD": "false",
+          "MinYear": "2008",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly",
+            "ThreeConsecutiveMonths"
+          ]
+        },
+        {
+          "IndicatorID": "55052",
+          "Description": "Total",
+          "HierarchicalDescription": "Labour force of local residents -- Employed residents -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "false",
+          "PPD": "false",
+          "MinYear": "2008",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly",
+            "ThreeConsecutiveMonths"
+          ]
+        },
+        {
+          "IndicatorID": "55057",
+          "Description": "Total",
+          "HierarchicalDescription": "Labour force of local residents -- Median monthly employment earnings -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2008",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "55132",
+          "Description": "Total rainfall",
+          "HierarchicalDescription": "Environment -- Weather -- Total rainfall",
+          "Val": "true",
+          "SPV": "false",
+          "PPV": "false",
+          "POT": "false",
+          "SPD": "false",
+          "PPD": "false",
+          "MinYear": "2010",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly"
+          ]
+        },
+        {
+          "IndicatorID": "55133",
+          "Description": "Total sunshine duration",
+          "HierarchicalDescription": "Environment -- Weather -- Total sunshine duration",
+          "Val": "true",
+          "SPV": "false",
+          "PPV": "false",
+          "POT": "false",
+          "SPD": "false",
+          "PPD": "false",
+          "MinYear": "2010",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly"
+          ]
+        },
+        {
+          "IndicatorID": "55138",
+          "Description": "Total",
+          "HierarchicalDescription": "Environment -- Waste -- Municipal solid waste -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2001",
+          "MaxYear": "2025",
+          "frequencies": [
+            "Yearly"
+          ]
+        },
+        {
+          "IndicatorID": "55231",
+          "Description": "Total equity capital",
+          "HierarchicalDescription": "Direct investment -- Inward direct investment -- Enterprises -- Equity capital -- Total equity capital",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2002",
+          "MaxYear": "2025",
+          "frequencies": [
+            "Yearly"
+          ]
+        },
+        {
+          "IndicatorID": "60207",
+          "Description": "Total",
+          "HierarchicalDescription": "National accounts -- Chain volume measures of gross value added of principal economic activities in chained (2023) dollars (measured as gross value added at producers' prices) -- Secondary sector -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "false",
+          "PPD": "false",
+          "MinYear": "2008",
+          "MaxYear": "2024",
+          "frequencies": [
+            "Yearly"
+          ]
+        },
+        {
+          "IndicatorID": "60213",
+          "Description": "Total",
+          "HierarchicalDescription": "National accounts -- Chain volume measures of gross value added of principal economic activities in chained (2023) dollars (measured as gross value added at producers' prices) -- Tertiary sector -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "false",
+          "PPD": "false",
+          "MinYear": "2008",
+          "MaxYear": "2024",
+          "frequencies": [
+            "Yearly"
+          ]
+        },
+        {
+          "IndicatorID": "60267",
+          "Description": "Total",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Non-gaming spending of visitors -- Data derived by extrapolation -- Per-capita non-gaming spending \nof visitors -- Per-capita Spending by Major Type of Expense -- Accommodation -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2010",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "60283",
+          "Description": "Total",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Non-gaming spending of visitors -- Data derived by extrapolation -- Per-capita non-gaming spending \nof visitors -- Per-capita Spending by Major Type of Expense -- Food & Beverage -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2010",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "60299",
+          "Description": "Total",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Non-gaming spending of visitors -- Data derived by extrapolation -- Per-capita non-gaming spending \nof visitors -- Per-capita Spending by Major Type of Expense -- Transport -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2010",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "60316",
+          "Description": "Total",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Non-gaming spending of visitors -- Data derived by extrapolation -- Per-capita non-gaming spending \nof visitors -- Per-capita Shopping Spending by Major Type of Expense -- Clothing -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2010",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "60332",
+          "Description": "Total",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Non-gaming spending of visitors -- Data derived by extrapolation -- Per-capita non-gaming spending \nof visitors -- Per-capita Shopping Spending by Major Type of Expense -- Jewellery & Watches -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2010",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "60348",
+          "Description": "Total",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Non-gaming spending of visitors -- Data derived by extrapolation -- Per-capita non-gaming spending \nof visitors -- Per-capita Shopping Spending by Major Type of Expense -- Local Food Products -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2010",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "60364",
+          "Description": "Total",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Non-gaming spending of visitors -- Data derived by extrapolation -- Per-capita non-gaming spending \nof visitors -- Per-capita Shopping Spending by Major Type of Expense -- Cosmetics & Perfume -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2010",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "60380",
+          "Description": "Total",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Non-gaming spending of visitors -- Data derived by extrapolation -- Per-capita non-gaming spending \nof visitors -- Per-capita Shopping Spending by Major Type of Expense -- Handbags & Shoes -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2010",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "60401",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of exports by country / territory of destination -- Asia -- Singapore -- Garments -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "60415",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of exports by country / territory of destination -- Asia -- Malaysia -- Garments -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "60545",
+          "Description": "Total",
+          "HierarchicalDescription": "Labour force of local residents -- Employed residents -- Median age -- Total",
+          "Val": "true",
+          "SPV": "false",
+          "PPV": "false",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2013",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "64198",
+          "Description": "Total",
+          "HierarchicalDescription": "Tourism and services -- Tourism Satellite Account -- Tourism Value Added at current producers' prices -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2010",
+          "MaxYear": "2024",
+          "frequencies": [
+            "Yearly"
+          ]
+        },
+        {
+          "IndicatorID": "64347",
+          "Description": "Total",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Non-gaming spending of visitors -- Data derived by extrapolation -- Per-capita non-gaming spending of overnight visitors -- Per-capita Spending by Major Type of Expense -- Shopping -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2010",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "64373",
+          "Description": "Total",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Non-gaming spending of visitors -- Data derived by extrapolation -- Per-capita non-gaming spending of overnight visitors -- Per-capita Spending by Major Type of Expense -- Accommodation -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2010",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "64399",
+          "Description": "Total",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Non-gaming spending of visitors -- Data derived by extrapolation -- Per-capita non-gaming spending of overnight visitors -- Per-capita Spending by Major Type of Expense -- Food & Beverage -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2010",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "64425",
+          "Description": "Total",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Non-gaming spending of visitors -- Data derived by extrapolation -- Per-capita non-gaming spending of overnight visitors -- Per-capita Spending by Major Type of Expense -- Transport -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2010",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "64452",
+          "Description": "Total",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Non-gaming spending of visitors -- Data derived by extrapolation -- Per-capita non-gaming spending of overnight visitors -- Per-capita Shopping Spending by Major Type of Expense -- Clothing -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2010",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "64478",
+          "Description": "Total",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Non-gaming spending of visitors -- Data derived by extrapolation -- Per-capita non-gaming spending of overnight visitors -- Per-capita Shopping Spending by Major Type of Expense -- Jewellery & Watches -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2010",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "64504",
+          "Description": "Total",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Non-gaming spending of visitors -- Data derived by extrapolation -- Per-capita non-gaming spending of overnight visitors -- Per-capita Shopping Spending by Major Type of Expense -- Local Food Products -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2010",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "64530",
+          "Description": "Total",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Non-gaming spending of visitors -- Data derived by extrapolation -- Per-capita non-gaming spending of overnight visitors -- Per-capita Shopping Spending by Major Type of Expense -- Cosmetics & Perfume -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2010",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "64556",
+          "Description": "Total",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Non-gaming spending of visitors -- Data derived by extrapolation -- Per-capita non-gaming spending of overnight visitors -- Per-capita Shopping Spending by Major Type of Expense -- Handbags & Shoes -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2010",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "64583",
+          "Description": "Total",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Non-gaming spending of visitors -- Data derived by extrapolation -- Per-capita non-gaming spending of same-day visitors -- Per-capita Spending by Major Type of Expense -- Shopping -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2010",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "64635",
+          "Description": "Total",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Non-gaming spending of visitors -- Data derived by extrapolation -- Per-capita non-gaming spending of same-day visitors -- Per-capita Spending by Major Type of Expense -- Food & Beverage -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2010",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "64661",
+          "Description": "Total",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Non-gaming spending of visitors -- Data derived by extrapolation -- Per-capita non-gaming spending of same-day visitors -- Per-capita Spending by Major Type of Expense -- Transport -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2010",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "64688",
+          "Description": "Total",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Non-gaming spending of visitors -- Data derived by extrapolation -- Per-capita non-gaming spending of same-day visitors -- Per-capita Shopping Spending by Major Type of Expense -- Clothing -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2010",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "64714",
+          "Description": "Total",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Non-gaming spending of visitors -- Data derived by extrapolation -- Per-capita non-gaming spending of same-day visitors -- Per-capita Shopping Spending by Major Type of Expense -- Jewellery & Watches -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2010",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "64740",
+          "Description": "Total",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Non-gaming spending of visitors -- Data derived by extrapolation -- Per-capita non-gaming spending of same-day visitors -- Per-capita Shopping Spending by Major Type of Expense -- Local Food Products -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2010",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "64766",
+          "Description": "Total",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Non-gaming spending of visitors -- Data derived by extrapolation -- Per-capita non-gaming spending of same-day visitors -- Per-capita Shopping Spending by Major Type of Expense -- Cosmetics & Perfume -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2010",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "64792",
+          "Description": "Total",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Non-gaming spending of visitors -- Data derived by extrapolation -- Per-capita non-gaming spending of same-day visitors -- Per-capita Shopping Spending by Major Type of Expense -- Handbags & Shoes -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2010",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "64818",
+          "Description": "Total",
+          "HierarchicalDescription": "Demographic -- Household -- Households by the starting year of occupancy of buildings -- Total",
+          "Val": "true",
+          "SPV": "false",
+          "PPV": "false",
+          "POT": "false",
+          "SPD": "false",
+          "PPD": "false",
+          "MinYear": "2001",
+          "MaxYear": "2021",
+          "frequencies": [
+            "Yearly"
+          ]
+        },
+        {
+          "IndicatorID": "65013",
+          "Description": "Total Receipts",
+          "HierarchicalDescription": "Tourism and services -- MICE -- Receipts and Expenditure of Exhibitions -- Total Receipts",
+          "Val": "true",
+          "SPV": "false",
+          "PPV": "false",
+          "POT": "false",
+          "SPD": "false",
+          "PPD": "false",
+          "MinYear": "2011",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "65023",
+          "Description": "Total Expenditure",
+          "HierarchicalDescription": "Tourism and services -- MICE -- Receipts and Expenditure of Exhibitions -- Total Expenditure",
+          "Val": "true",
+          "SPV": "false",
+          "PPV": "false",
+          "POT": "false",
+          "SPD": "false",
+          "PPD": "false",
+          "MinYear": "2011",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "67152",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of exports by country / territory of destination -- Europe -- Total -- Garments -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "67165",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Balance of trade -- Europe -- Total",
+          "Val": "true",
+          "SPV": "false",
+          "PPV": "false",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "67228",
+          "Description": "Total",
+          "HierarchicalDescription": "Construction and real estate transaction -- Automobile and Motorcycle Parking Spaces -- Total",
+          "Val": "true",
+          "SPV": "false",
+          "PPV": "false",
+          "POT": "false",
+          "SPD": "false",
+          "PPD": "false",
+          "MinYear": "2014",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "67255",
+          "Description": "Total",
+          "HierarchicalDescription": "Construction and real estate transaction -- Automobile and Motorcycle Parking Spaces -- Parking spaces for car -- Total",
+          "Val": "true",
+          "SPV": "false",
+          "PPV": "false",
+          "POT": "false",
+          "SPD": "false",
+          "PPD": "false",
+          "MinYear": "2014",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "67360",
+          "Description": "Total",
+          "HierarchicalDescription": "Construction and real estate transaction -- Automobile and Motorcycle Parking Spaces -- Parking spaces for motorcycles -- Total",
+          "Val": "true",
+          "SPV": "false",
+          "PPV": "false",
+          "POT": "false",
+          "SPD": "false",
+          "PPD": "false",
+          "MinYear": "2014",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "67683",
+          "Description": "Total",
+          "HierarchicalDescription": "Construction and real estate transaction -- Floor area of office units by parish and occupancy status -- Total",
+          "Val": "true",
+          "SPV": "false",
+          "PPV": "false",
+          "POT": "false",
+          "SPD": "false",
+          "PPD": "false",
+          "MinYear": "2019",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "68081",
+          "Description": "Total",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Non-gaming spending of visitors -- Data derived by extrapolation -- Per-capita non-gaming spending \nof visitors -- Per-capita Spending by Major Type of Expense -- Others -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2018",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "68108",
+          "Description": "Total",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Non-gaming spending of visitors -- Data derived by extrapolation -- Per-capita non-gaming spending \nof visitors -- Per-capita Shopping Spending by Major Type of Expense -- Others -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2018",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "68135",
+          "Description": "Total",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Non-gaming spending of visitors -- Data derived by extrapolation -- Per-capita non-gaming spending of overnight visitors -- Per-capita Spending by Major Type of Expense -- Others -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2018",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "68162",
+          "Description": "Total",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Non-gaming spending of visitors -- Data derived by extrapolation -- Per-capita non-gaming spending of overnight visitors -- Per-capita Shopping Spending by Major Type of Expense -- Others -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2018",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "68189",
+          "Description": "Total",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Non-gaming spending of visitors -- Data derived by extrapolation -- Per-capita non-gaming spending of same-day visitors -- Per-capita Spending by Major Type of Expense -- Others -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2018",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "68216",
+          "Description": "Total",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Non-gaming spending of visitors -- Data derived by extrapolation -- Per-capita non-gaming spending of same-day visitors -- Per-capita Shopping Spending by Major Type of Expense -- Others -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2018",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "68718",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of exports by country / territory of destination -- Asia -- India -- Garments -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "68737",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of exports by country / territory of destination -- Asia -- Vietnam -- Garments -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "68774",
+          "Description": "Total imports of goods",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Asia -- Vietnam -- Total imports of goods",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "68776",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Asia -- Vietnam -- Consumer goods -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "68787",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Asia -- Vietnam -- Raw materials and semi-manufactures -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "68792",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Asia -- Vietnam -- Capital goods -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "68816",
+          "Description": "Total exports of goods",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of exports by country / territory of destination -- Europe -- European Union -- Netherlands -- Total exports of goods",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "68818",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of exports by country / territory of destination -- Europe -- European Union -- Netherlands -- Garments -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "68859",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- All countries / territories -- Consumer goods -- Food and beverages -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "68862",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Europe -- Total -- Consumer goods -- Food and beverages -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "68864",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Europe -- European Union -- Total -- Consumer goods -- Food and beverages -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "68866",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Europe -- European Union -- Germany -- Consumer goods -- Food and beverages -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "68868",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Europe -- European Union -- France -- Consumer goods -- Food and beverages -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "68870",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Europe -- European Union -- Italy -- Consumer goods -- Food and beverages -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "68872",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Europe -- Switzerlands -- Consumer goods -- Food and beverages -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "68874",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Europe -- UK -- Consumer goods -- Food and beverages -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "68876",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Americas -- Total -- Consumer goods -- Food and beverages -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "68878",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Americas -- USA -- Consumer goods -- Food and beverages -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "68880",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Asia -- Total -- Consumer goods -- Food and beverages -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "68882",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Asia -- Chinese mainland -- Consumer goods -- Food and beverages -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "68884",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Asia -- Hong Kong Special Administrative Region -- Consumer goods -- Food and beverages -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "68886",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Asia -- Taiwan Region -- Consumer goods -- Food and beverages -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "68888",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Asia -- Japan -- Consumer goods -- Food and beverages -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "68890",
+          "Description": "Total",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Asia -- Vietnam -- Consumer goods -- Food and beverages -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "search_all_imported_goods",
+      "method": "getIndicatorID",
+      "params": {
+        "strIndicatorDescription": "All imported goods",
+        "vLanguageType": "English"
+      },
+      "attempted_utc": "2026-11-10T10:51:25.017069+00:00",
+      "url": "https://www.dsec.gov.mo/TimeSeriesDatabase.asmx/getIndicatorID?strIndicatorDescription=All+imported+goods&vLanguageType=English",
+      "http_status": 200,
+      "response_file": "data/provenance/search_all_imported_goods.xml",
+      "response_sha256": "ebeced67e46c33a61771e56a0fd2c35b5957b4e118664c8a02117d2742a98920",
+      "status": "no_indicator_returned",
+      "indicators": []
+    },
+    {
+      "key": "search_visitors_leaf",
+      "method": "getIndicatorID",
+      "params": {
+        "strIndicatorDescription": "Visitors",
+        "vLanguageType": "English"
+      },
+      "attempted_utc": "2026-11-10T10:51:25.017573+00:00",
+      "url": "https://www.dsec.gov.mo/TimeSeriesDatabase.asmx/getIndicatorID?strIndicatorDescription=Visitors&vLanguageType=English",
+      "http_status": 200,
+      "response_file": "data/provenance/search_visitors_leaf.xml",
+      "response_sha256": "038c1667a35bfd1e4a46230c50e8d68edee898f36186561c7b8766a2117d592b",
+      "status": "parsed_metadata",
+      "indicators": [
+        {
+          "IndicatorID": "14013",
+          "Description": "Same-day Visitors by Mode of Transport",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Visitors -- Number of Visitors and Non-Residents -- Same-day Visitors by Mode of Transport",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2007",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "14302",
+          "Description": "Visitors by Issuing Place of Travel Document",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Visitors -- Average Length of Stay of Visitors -- Visitors by Issuing Place of Travel Document",
+          "Val": "true",
+          "SPV": "false",
+          "PPV": "false",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2011",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "14330",
+          "Description": "Overnight Visitors by Issuing Place of Travel Document",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Visitors -- Average Length of Stay of Visitors -- Overnight Visitors by Issuing Place of Travel Document",
+          "Val": "true",
+          "SPV": "false",
+          "PPV": "false",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2011",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "14358",
+          "Description": "Same-Day Visitors by Issuing Place of Travel Document",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Visitors -- Average Length of Stay of Visitors -- Same-Day Visitors by Issuing Place of Travel Document",
+          "Val": "true",
+          "SPV": "false",
+          "PPV": "false",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2011",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "14396",
+          "Description": "Total non-gaming spending of visitors",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Non-gaming spending of visitors -- Data derived by extrapolation -- Total non-gaming spending of visitors",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2010",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "14475",
+          "Description": "Total non-gaming spending of overnight visitors",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Non-gaming spending of visitors -- Data derived by extrapolation -- Total non-gaming spending of visitors -- Total non-gaming spending of overnight visitors",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "true",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2010",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "14476",
+          "Description": "Total non-gaming spending of same-day visitors",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Non-gaming spending of visitors -- Data derived by extrapolation -- Total non-gaming spending of visitors -- Total non-gaming spending of same-day visitors",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "true",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2010",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "60896",
+          "Description": "Visitors by Issuing Place of Travel Document",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Visitors -- Cumulative average length of stay of visitors -- Visitors by Issuing Place of Travel Document",
+          "Val": "true",
+          "SPV": "false",
+          "PPV": "false",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2011",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "60924",
+          "Description": "Overnight Visitors by Issuing Place of Travel Document",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Visitors -- Cumulative average length of stay of visitors -- Overnight Visitors by Issuing Place of Travel Document",
+          "Val": "true",
+          "SPV": "false",
+          "PPV": "false",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2011",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "60952",
+          "Description": "Same-Day Visitors by Issuing Place of Travel Document",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Visitors -- Cumulative average length of stay of visitors -- Same-Day Visitors by Issuing Place of Travel Document",
+          "Val": "true",
+          "SPV": "false",
+          "PPV": "false",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2011",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "66884",
+          "Description": "Visitors from the Greater Bay Area",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Visitors -- Visitor Arrivals -- Number of visitors in and after 2008 -- Same-day Visitors -- Visitors from the Greater Bay Area",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2017",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "66895",
+          "Description": "Visitors from the Greater Bay Area",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Visitors -- Visitor Arrivals -- Number of visitors in and after 2008 -- Overnight Visitors -- Visitors from the Greater Bay Area",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2017",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "68647",
+          "Description": "Professional Visitors",
+          "HierarchicalDescription": "Tourism and services -- MICE -- Exhibitors and Professional Visitors of Exhibitions -- Professional Visitors",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2014",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "68892",
+          "Description": "Visitors from Chinese mainland travelling under the \"tourist group multi-entry measure\"",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Visitors -- Visitor Arrivals -- Number of visitors in and after 2008 -- Visitors -- Visitors from Chinese mainland travelling under the \"tourist group multi-entry measure\"",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2024",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "68893",
+          "Description": "Visitors from Chinese mainland travelling under the \"one trip per week measure\"",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Visitors -- Visitor Arrivals -- Number of visitors in and after 2008 -- Visitors -- Visitors from Chinese mainland travelling under the \"one trip per week measure\"",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2025",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "68894",
+          "Description": "Visitors from Chinese mainland travelling under the \"multiple-entry measure\"",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Visitors -- Visitor Arrivals -- Number of visitors in and after 2008 -- Visitors -- Visitors from Chinese mainland travelling under the \"multiple-entry measure\"",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2025",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        }
+      ]
+    }
+  ]
+}

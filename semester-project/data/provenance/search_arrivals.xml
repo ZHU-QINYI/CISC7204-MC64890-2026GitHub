@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<getIndicatorIDResult xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.dsec.gov.mo/">
+  <StatusCode>0</StatusCode>
+  <DSECIndicators>
+    <DSECIndicator>
+      <IndicatorID>9027</IndicatorID>
+      <Description>New arrivals from Chinese mainland with one-way permit</Description>
+      <HierarchicalDescription>Demographic -- Migration -- New arrivals from Chinese mainland with one-way permit</HierarchicalDescription>
+      <Val>true</Val>
+      <SPV>true</SPV>
+      <PPV>true</PPV>
+      <POT>false</POT>
+      <SPD>true</SPD>
+      <PPD>true</PPD>
+      <AvailableDataPeriod>
+        <DataPeriod>Yearly</DataPeriod>
+        <DataPeriod>Monthly</DataPeriod>
+        <DataPeriod>Quarterly</DataPeriod>
+      </AvailableDataPeriod>
+      <MinYear>1985</MinYear>
+      <MaxYear>2026</MaxYear>
+    </DSECIndicator>
+    <DSECIndicator>
+      <IndicatorID>14168</IndicatorID>
+      <Description>Visitor arrivals from Chinese mainland travelling under the Individual Visit Scheme</Description>
+      <HierarchicalDescription>Tourism and services -- Tourism -- Visitors -- Visitor Arrivals -- Number of visitors in and after 2008 -- Visitors -- Visitor arrivals from Chinese mainland travelling under the Individual Visit Scheme</HierarchicalDescription>
+      <Val>true</Val>
+      <SPV>true</SPV>
+      <PPV>true</PPV>
+      <POT>false</POT>
+      <SPD>true</SPD>
+      <PPD>true</PPD>
+      <AvailableDataPeriod>
+        <DataPeriod>Yearly</DataPeriod>
+        <DataPeriod>Monthly</DataPeriod>
+        <DataPeriod>Quarterly</DataPeriod>
+      </AvailableDataPeriod>
+      <MinYear>2008</MinYear>
+      <MaxYear>2026</MaxYear>
+    </DSECIndicator>
+    <DSECIndicator>
+      <IndicatorID>65630</IndicatorID>
+      <Description>Visitor arrivals from Chinese mainland travelling under the Individual Visit Scheme</Description>
+      <HierarchicalDescription>Tourism and services -- Tourism -- Visitors -- Visitor Arrivals -- Number of visitors in and after 2008 -- Same-day Visitors -- Visitor arrivals from Chinese mainland travelling under the Individual Visit Scheme</HierarchicalDescription>
+      <Val>true</Val>
+      <SPV>true</SPV>
+      <PPV>true</PPV>
+      <POT>false</POT>
+      <SPD>true</SPD>
+      <PPD>true</PPD>
+      <AvailableDataPeriod>
+        <DataPeriod>Yearly</DataPeriod>
+        <DataPeriod>Monthly</DataPeriod>
+        <DataPeriod>Quarterly</DataPeriod>
+      </AvailableDataPeriod>
+      <MinYear>2010</MinYear>
+      <MaxYear>2026</MaxYear>
+    </DSECIndicator>
+    <DSECIndicator>
+      <IndicatorID>65642</IndicatorID>
+      <Description>Visitor arrivals from Chinese mainland travelling under the Individual Visit Scheme</Description>
+      <HierarchicalDescription>Tourism and services -- Tourism -- Visitors -- Visitor Arrivals -- Number of visitors in and after 2008 -- Overnight Visitors -- Visitor arrivals from Chinese mainland travelling under the Individual Visit Scheme</HierarchicalDescription>
+      <Val>true</Val>
+      <SPV>true</SPV>
+      <PPV>true</PPV>
+      <POT>false</POT>
+      <SPD>true</SPD>
+      <PPD>true</PPD>
+      <AvailableDataPeriod>
+        <DataPeriod>Yearly</DataPeriod>
+        <DataPeriod>Monthly</DataPeriod>
+        <DataPeriod>Quarterly</DataPeriod>
+      </AvailableDataPeriod>
+      <MinYear>2010</MinYear>
+      <MaxYear>2026</MaxYear>
+    </DSECIndicator>
+    <DSECIndicator>
+      <IndicatorID>65654</IndicatorID>
+      <Description>Visitor arrivals from Chinese mainland travelling under the Individual Visit Scheme</Description>
+      <HierarchicalDescription>Tourism and services -- Tourism -- Visitors -- Visitor Departures -- Visitor arrivals from Chinese mainland travelling under the Individual Visit Scheme</HierarchicalDescription>
+      <Val>true</Val>
+      <SPV>true</SPV>
+      <PPV>true</PPV>
+      <POT>false</POT>
+      <SPD>true</SPD>
+      <PPD>true</PPD>
+      <AvailableDataPeriod>
+        <DataPeriod>Yearly</DataPeriod>
+        <DataPeriod>Monthly</DataPeriod>
+        <DataPeriod>Quarterly</DataPeriod>
+      </AvailableDataPeriod>
+      <MinYear>2010</MinYear>
+      <MaxYear>2026</MaxYear>
+    </DSECIndicator>
+  </DSECIndicators>
+</getIndicatorIDResult>

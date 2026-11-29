@@ -1,0 +1,1112 @@
+{
+  "purpose": "Metadata only; not historical extraction parameters or revision authentication",
+  "records": [
+    {
+      "key": "indicator_65050",
+      "method": "getIndicatorByID",
+      "params": {
+        "iIndicatorID": 65050,
+        "vLanguageType": "English"
+      },
+      "attempted_utc": "2026-11-10T10:50:30.256696+00:00",
+      "url": "https://www.dsec.gov.mo/TimeSeriesDatabase.asmx/getIndicatorByID?iIndicatorID=65050&vLanguageType=English",
+      "http_status": 200,
+      "response_file": "data/provenance/indicator_65050.xml",
+      "response_sha256": "4866d79c01939ac539ef888f1d641bea08a8f766ad74b1f80e949ff42a7de50a",
+      "status": "parsed_metadata",
+      "indicators": [
+        {
+          "IndicatorID": "65050",
+          "Description": "Macao",
+          "HierarchicalDescription": "Construction and real estate transaction -- Residential property price index(2011=100) -- Overall -- By district -- Macao",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2011",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly",
+            "ThreeConsecutiveMonths"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "search_domestic_exports",
+      "method": "getIndicatorID",
+      "params": {
+        "strIndicatorDescription": "Domestic exports",
+        "vLanguageType": "English"
+      },
+      "attempted_utc": "2026-11-10T10:50:30.257807+00:00",
+      "url": "https://www.dsec.gov.mo/TimeSeriesDatabase.asmx/getIndicatorID?strIndicatorDescription=Domestic+exports&vLanguageType=English",
+      "http_status": 200,
+      "response_file": "data/provenance/search_domestic_exports.xml",
+      "response_sha256": "ebeced67e46c33a61771e56a0fd2c35b5957b4e118664c8a02117d2742a98920",
+      "status": "no_indicator_returned",
+      "indicators": []
+    },
+    {
+      "key": "search_reexports",
+      "method": "getIndicatorID",
+      "params": {
+        "strIndicatorDescription": "Re-exports",
+        "vLanguageType": "English"
+      },
+      "attempted_utc": "2026-11-10T10:50:30.258342+00:00",
+      "url": "https://www.dsec.gov.mo/TimeSeriesDatabase.asmx/getIndicatorID?strIndicatorDescription=Re-exports&vLanguageType=English",
+      "http_status": 200,
+      "response_file": "data/provenance/search_reexports.xml",
+      "response_sha256": "ebeced67e46c33a61771e56a0fd2c35b5957b4e118664c8a02117d2742a98920",
+      "status": "no_indicator_returned",
+      "indicators": []
+    },
+    {
+      "key": "search_imports",
+      "method": "getIndicatorID",
+      "params": {
+        "strIndicatorDescription": "Imports",
+        "vLanguageType": "English"
+      },
+      "attempted_utc": "2026-11-10T10:50:31.024868+00:00",
+      "url": "https://www.dsec.gov.mo/TimeSeriesDatabase.asmx/getIndicatorID?strIndicatorDescription=Imports&vLanguageType=English",
+      "http_status": 200,
+      "response_file": "data/provenance/search_imports.xml",
+      "response_sha256": "92610a1a59216a7cbad37b466531c91aa53735fcdd0074dc2008306ab3b4947e",
+      "status": "parsed_metadata",
+      "indicators": [
+        {
+          "IndicatorID": "1017",
+          "Description": "Imports",
+          "HierarchicalDescription": "Expenditure-based GDP, at current prices -- Gross Domestic Product (GDP) -- Imports",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "true",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "1998",
+          "MaxYear": "2010",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "1018",
+          "Description": "Imports of goods",
+          "HierarchicalDescription": "Expenditure-based GDP, at current prices -- Gross Domestic Product (GDP) -- Imports -- Imports of goods",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "true",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "1998",
+          "MaxYear": "2010",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "1019",
+          "Description": "Imports of services",
+          "HierarchicalDescription": "Expenditure-based GDP, at current prices -- Gross Domestic Product (GDP) -- Imports -- Imports of services",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "true",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "1998",
+          "MaxYear": "2010",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "1034",
+          "Description": "Imports",
+          "HierarchicalDescription": "Expenditure-based GDP, at constant prices (2002) -- Imports",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "true",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "1998",
+          "MaxYear": "2010",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "1035",
+          "Description": "Imports of goods",
+          "HierarchicalDescription": "Expenditure-based GDP, at constant prices (2002) -- Imports -- Imports of goods",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "true",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "1998",
+          "MaxYear": "2010",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "1036",
+          "Description": "Imports of services",
+          "HierarchicalDescription": "Expenditure-based GDP, at constant prices (2002) -- Imports -- Imports of services",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "true",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "1998",
+          "MaxYear": "2010",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "1125",
+          "Description": "Imports",
+          "HierarchicalDescription": "National accounts -- Expenditure-based GDP at current prices -- GDP -- Imports",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "true",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "1982",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "1126",
+          "Description": "Imports of goods",
+          "HierarchicalDescription": "National accounts -- Expenditure-based GDP at current prices -- GDP -- Imports -- Imports of goods",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "true",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "1982",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "1127",
+          "Description": "Imports of services",
+          "HierarchicalDescription": "National accounts -- Expenditure-based GDP at current prices -- GDP -- Imports -- Imports of services",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "true",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "1982",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "1147",
+          "Description": "Imports",
+          "HierarchicalDescription": "National accounts -- Expenditure-based GDP, in chained (2024) dollars -- Gross Domestic Product (GDP) -- Imports",
+          "Val": "true",
+          "SPV": "false",
+          "PPV": "false",
+          "POT": "false",
+          "SPD": "false",
+          "PPD": "false",
+          "MinYear": "1982",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "1149",
+          "Description": "Imports of goods",
+          "HierarchicalDescription": "National accounts -- Expenditure-based GDP, in chained (2024) dollars -- Gross Domestic Product (GDP) -- Imports -- Imports of goods",
+          "Val": "true",
+          "SPV": "false",
+          "PPV": "false",
+          "POT": "false",
+          "SPD": "false",
+          "PPD": "false",
+          "MinYear": "1982",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "1150",
+          "Description": "Imports of services",
+          "HierarchicalDescription": "National accounts -- Expenditure-based GDP, in chained (2024) dollars -- Gross Domestic Product (GDP) -- Imports -- Imports of services",
+          "Val": "true",
+          "SPV": "false",
+          "PPV": "false",
+          "POT": "false",
+          "SPD": "false",
+          "PPD": "false",
+          "MinYear": "1982",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "1171",
+          "Description": "Imports",
+          "HierarchicalDescription": "National accounts -- Year-on-year real change -- Gross Domestic Product (GDP) -- Imports",
+          "Val": "true",
+          "SPV": "false",
+          "PPV": "false",
+          "POT": "false",
+          "SPD": "false",
+          "PPD": "false",
+          "MinYear": "1983",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "1173",
+          "Description": "Imports of goods",
+          "HierarchicalDescription": "National accounts -- Year-on-year real change -- Gross Domestic Product (GDP) -- Imports -- Imports of goods",
+          "Val": "true",
+          "SPV": "false",
+          "PPV": "false",
+          "POT": "false",
+          "SPD": "false",
+          "PPD": "false",
+          "MinYear": "1983",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "1174",
+          "Description": "Imports of services",
+          "HierarchicalDescription": "National accounts -- Year-on-year real change -- Gross Domestic Product (GDP) -- Imports -- Imports of services",
+          "Val": "true",
+          "SPV": "false",
+          "PPV": "false",
+          "POT": "false",
+          "SPD": "false",
+          "PPD": "false",
+          "MinYear": "1983",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2116",
+          "Description": "Total imports of goods",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- All countries / territories -- Total imports of goods",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2132",
+          "Description": "Total imports of goods",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Europe -- European Union -- Total -- Total imports of goods",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2147",
+          "Description": "Total imports of goods",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Europe -- European Union -- Germany -- Total imports of goods",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2162",
+          "Description": "Total imports of goods",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Europe -- UK -- Total imports of goods",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2177",
+          "Description": "Total imports of goods",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Europe -- European Union -- France -- Total imports of goods",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2193",
+          "Description": "Total imports of goods",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Americas -- Total -- Total imports of goods",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2208",
+          "Description": "Total imports of goods",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Americas -- USA -- Total imports of goods",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2224",
+          "Description": "Total imports of goods",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Asia -- Total -- Total imports of goods",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2239",
+          "Description": "Total imports of goods",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Asia -- Chinese mainland -- Total imports of goods",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2254",
+          "Description": "Total imports of goods",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Asia -- Hong Kong Special Administrative Region -- Total imports of goods",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2269",
+          "Description": "Total imports of goods",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Asia -- Taiwan Region -- Total imports of goods",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "2284",
+          "Description": "Total imports of goods",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Asia -- Japan -- Total imports of goods",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "60866",
+          "Description": "Taxes on imports",
+          "HierarchicalDescription": "National accounts -- Gross domestic product (GDP) at current producers' prices, by production approach -- Taxes on imports",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "1991",
+          "MaxYear": "2024",
+          "frequencies": [
+            "Yearly"
+          ]
+        },
+        {
+          "IndicatorID": "68774",
+          "Description": "Total imports of goods",
+          "HierarchicalDescription": "External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Asia -- Vietnam -- Total imports of goods",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2000",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "search_visitors",
+      "method": "getIndicatorID",
+      "params": {
+        "strIndicatorDescription": "Visitor arrivals",
+        "vLanguageType": "English"
+      },
+      "attempted_utc": "2026-11-10T10:50:31.064481+00:00",
+      "url": "https://www.dsec.gov.mo/TimeSeriesDatabase.asmx/getIndicatorID?strIndicatorDescription=Visitor+arrivals&vLanguageType=English",
+      "http_status": 200,
+      "response_file": "data/provenance/search_visitors.xml",
+      "response_sha256": "b4b38aef0a77d04d38b6a7913e4edbe170811f0bfdc2b94c8e8af00c0dd6d855",
+      "status": "parsed_metadata",
+      "indicators": [
+        {
+          "IndicatorID": "14168",
+          "Description": "Visitor arrivals from Chinese mainland travelling under the Individual Visit Scheme",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Visitors -- Visitor Arrivals -- Number of visitors in and after 2008 -- Visitors -- Visitor arrivals from Chinese mainland travelling under the Individual Visit Scheme",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2008",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "65630",
+          "Description": "Visitor arrivals from Chinese mainland travelling under the Individual Visit Scheme",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Visitors -- Visitor Arrivals -- Number of visitors in and after 2008 -- Same-day Visitors -- Visitor arrivals from Chinese mainland travelling under the Individual Visit Scheme",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2010",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "65642",
+          "Description": "Visitor arrivals from Chinese mainland travelling under the Individual Visit Scheme",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Visitors -- Visitor Arrivals -- Number of visitors in and after 2008 -- Overnight Visitors -- Visitor arrivals from Chinese mainland travelling under the Individual Visit Scheme",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2010",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        },
+        {
+          "IndicatorID": "65654",
+          "Description": "Visitor arrivals from Chinese mainland travelling under the Individual Visit Scheme",
+          "HierarchicalDescription": "Tourism and services -- Tourism -- Visitors -- Visitor Departures -- Visitor arrivals from Chinese mainland travelling under the Individual Visit Scheme",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2010",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "indicator_65060",
+      "method": "getIndicatorByID",
+      "params": {
+        "iIndicatorID": 65060,
+        "vLanguageType": "English"
+      },
+      "attempted_utc": "2026-11-10T10:50:32.000910+00:00",
+      "url": "https://www.dsec.gov.mo/TimeSeriesDatabase.asmx/getIndicatorByID?iIndicatorID=65060&vLanguageType=English",
+      "http_status": 200,
+      "response_file": "data/provenance/indicator_65060.xml",
+      "response_sha256": "287fae0c31e7de1909708b73cab24b5f311a52b45a31df2eaed28b6315fa86ee",
+      "status": "parsed_metadata",
+      "indicators": [
+        {
+          "IndicatorID": "65060",
+          "Description": "Macao",
+          "HierarchicalDescription": "Construction and real estate transaction -- Residential property price index(2011=100) -- Existing residential units -- By district -- Macao",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2011",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly",
+            "ThreeConsecutiveMonths"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "indicator_65068",
+      "method": "getIndicatorByID",
+      "params": {
+        "iIndicatorID": 65068,
+        "vLanguageType": "English"
+      },
+      "attempted_utc": "2026-11-10T10:50:32.002162+00:00",
+      "url": "https://www.dsec.gov.mo/TimeSeriesDatabase.asmx/getIndicatorByID?iIndicatorID=65068&vLanguageType=English",
+      "http_status": 200,
+      "response_file": "data/provenance/indicator_65068.xml",
+      "response_sha256": "597c88fbba4c3aaafb2a7998fc488dfddab6817063cca2606ab8727ffce1db60",
+      "status": "parsed_metadata",
+      "indicators": [
+        {
+          "IndicatorID": "65068",
+          "Description": "Pre-sale residential units",
+          "HierarchicalDescription": "Construction and real estate transaction -- Residential property price index(2011=100) -- Pre-sale residential units",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2011",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly",
+            "ThreeConsecutiveMonths"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "indicator_65071",
+      "method": "getIndicatorByID",
+      "params": {
+        "iIndicatorID": 65071,
+        "vLanguageType": "English"
+      },
+      "attempted_utc": "2026-11-10T10:50:32.003258+00:00",
+      "url": "https://www.dsec.gov.mo/TimeSeriesDatabase.asmx/getIndicatorByID?iIndicatorID=65071&vLanguageType=English",
+      "http_status": 200,
+      "response_file": "data/provenance/indicator_65071.xml",
+      "response_sha256": "3fe8f9c08287b98bf39e79798663b6f7e7d4dda97d66326c8074b3f5e5ab9479",
+      "status": "parsed_metadata",
+      "indicators": [
+        {
+          "IndicatorID": "65071",
+          "Description": "Macao",
+          "HierarchicalDescription": "Construction and real estate transaction -- Building units transacted -- Average price per square metre of usable area -- Residential -- Overall -- By district -- Macao",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2002",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "indicator_5057",
+      "method": "getIndicatorByID",
+      "params": {
+        "iIndicatorID": 5057,
+        "vLanguageType": "English"
+      },
+      "attempted_utc": "2026-11-10T10:50:32.515270+00:00",
+      "url": "https://www.dsec.gov.mo/TimeSeriesDatabase.asmx/getIndicatorByID?iIndicatorID=5057&vLanguageType=English",
+      "http_status": 200,
+      "response_file": "data/provenance/indicator_5057.xml",
+      "response_sha256": "9fefeef30207bfd1e2d67ff979568fd15fda7e556c72ad210f726e4f10b5dce7",
+      "status": "parsed_metadata",
+      "indicators": [
+        {
+          "IndicatorID": "5057",
+          "Description": "Macao",
+          "HierarchicalDescription": "Construction and real estate transaction -- Building units transacted -- Average price per square metre of usable area -- Residential -- Macao",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2004",
+          "MaxYear": "2018",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "indicator_11116",
+      "method": "getIndicatorByID",
+      "params": {
+        "iIndicatorID": 11116,
+        "vLanguageType": "English"
+      },
+      "attempted_utc": "2026-11-10T10:50:32.521269+00:00",
+      "url": "https://www.dsec.gov.mo/TimeSeriesDatabase.asmx/getIndicatorByID?iIndicatorID=11116&vLanguageType=English",
+      "http_status": 200,
+      "response_file": "data/provenance/indicator_11116.xml",
+      "response_sha256": "0f57e23854847cc7ee6b309daa3570a88bfe4edba6ba311418e9641560b7bf4b",
+      "status": "parsed_metadata",
+      "indicators": [
+        {
+          "IndicatorID": "11116",
+          "Description": "Overall median",
+          "HierarchicalDescription": "Labour force -- Median monthly employment earnings -- Overall median",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "1996",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "indicator_55057",
+      "method": "getIndicatorByID",
+      "params": {
+        "iIndicatorID": 55057,
+        "vLanguageType": "English"
+      },
+      "attempted_utc": "2026-11-10T10:50:32.568375+00:00",
+      "url": "https://www.dsec.gov.mo/TimeSeriesDatabase.asmx/getIndicatorByID?iIndicatorID=55057&vLanguageType=English",
+      "http_status": 200,
+      "response_file": "data/provenance/indicator_55057.xml",
+      "response_sha256": "1c6366b660989b3045b81b48496c66073b464399b649472668df3a92c4826fb2",
+      "status": "parsed_metadata",
+      "indicators": [
+        {
+          "IndicatorID": "55057",
+          "Description": "Total",
+          "HierarchicalDescription": "Labour force of local residents -- Median monthly employment earnings -- Total",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2008",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "indicator_60773",
+      "method": "getIndicatorByID",
+      "params": {
+        "iIndicatorID": 60773,
+        "vLanguageType": "English"
+      },
+      "attempted_utc": "2026-11-10T10:50:33.034005+00:00",
+      "url": "https://www.dsec.gov.mo/TimeSeriesDatabase.asmx/getIndicatorByID?iIndicatorID=60773&vLanguageType=English",
+      "http_status": 200,
+      "response_file": "data/provenance/indicator_60773.xml",
+      "response_sha256": "67e14371695939b561df4050b274d21143ec5c773ca2c4b6451084d0d5739855",
+      "status": "parsed_metadata",
+      "indicators": [
+        {
+          "IndicatorID": "60773",
+          "Description": "Gaming",
+          "HierarchicalDescription": "National accounts -- Expenditure-based GDP at current prices -- GDP -- Exports -- Exports of services -- Expenditure of non-residents in the domestic market -- Gaming",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "true",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2001",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "indicator_60774",
+      "method": "getIndicatorByID",
+      "params": {
+        "iIndicatorID": 60774,
+        "vLanguageType": "English"
+      },
+      "attempted_utc": "2026-11-10T10:50:33.047108+00:00",
+      "url": "https://www.dsec.gov.mo/TimeSeriesDatabase.asmx/getIndicatorByID?iIndicatorID=60774&vLanguageType=English",
+      "http_status": 200,
+      "response_file": "data/provenance/indicator_60774.xml",
+      "response_sha256": "155bfada74598080d5c751f2b3f488513e3076a4d2ff847e63ca35e94372ecc5",
+      "status": "parsed_metadata",
+      "indicators": [
+        {
+          "IndicatorID": "60774",
+          "Description": "Others",
+          "HierarchicalDescription": "National accounts -- Expenditure-based GDP at current prices -- GDP -- Exports -- Exports of services -- Expenditure of non-residents in the domestic market -- Others",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "true",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2001",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "indicator_60772",
+      "method": "getIndicatorByID",
+      "params": {
+        "iIndicatorID": 60772,
+        "vLanguageType": "English"
+      },
+      "attempted_utc": "2026-11-10T10:50:33.135848+00:00",
+      "url": "https://www.dsec.gov.mo/TimeSeriesDatabase.asmx/getIndicatorByID?iIndicatorID=60772&vLanguageType=English",
+      "http_status": 200,
+      "response_file": "data/provenance/indicator_60772.xml",
+      "response_sha256": "eb083b813eae99d0d99e32f3395061a94cf676504b02aac61f7fccf9c643cc88",
+      "status": "parsed_metadata",
+      "indicators": [
+        {
+          "IndicatorID": "60772",
+          "Description": "Expenditure of non-residents in the domestic market",
+          "HierarchicalDescription": "National accounts -- Expenditure-based GDP at current prices -- GDP -- Exports -- Exports of services -- Expenditure of non-residents in the domestic market",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "true",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2001",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "indicator_1124",
+      "method": "getIndicatorByID",
+      "params": {
+        "iIndicatorID": 1124,
+        "vLanguageType": "English"
+      },
+      "attempted_utc": "2026-11-10T10:50:33.536780+00:00",
+      "url": "https://www.dsec.gov.mo/TimeSeriesDatabase.asmx/getIndicatorByID?iIndicatorID=1124&vLanguageType=English",
+      "http_status": 200,
+      "response_file": "data/provenance/indicator_1124.xml",
+      "response_sha256": "b92d6333cc3eae9ee40eec515ef66e3c110fd9ebc5b279f6072b161a7124d5d6",
+      "status": "parsed_metadata",
+      "indicators": [
+        {
+          "IndicatorID": "1124",
+          "Description": "Exports of services",
+          "HierarchicalDescription": "National accounts -- Expenditure-based GDP at current prices -- GDP -- Exports -- Exports of services",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "true",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "1982",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Quarterly"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "indicator_1051",
+      "method": "getIndicatorByID",
+      "params": {
+        "iIndicatorID": 1051,
+        "vLanguageType": "English"
+      },
+      "attempted_utc": "2026-11-10T10:50:33.575537+00:00",
+      "url": "https://www.dsec.gov.mo/TimeSeriesDatabase.asmx/getIndicatorByID?iIndicatorID=1051&vLanguageType=English",
+      "http_status": 200,
+      "response_file": "data/provenance/indicator_1051.xml",
+      "response_sha256": "5aeecf52be4e9ccc8b9cebc10549e5e0fb0679acefdd3d302c9744bf95d48012",
+      "status": "parsed_metadata",
+      "indicators": [
+        {
+          "IndicatorID": "1051",
+          "Description": "Game of chance",
+          "HierarchicalDescription": "Tourism and services -- Gaming -- Gross gaming revenue -- Game of chance",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "2002",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "indicator_5035",
+      "method": "getIndicatorByID",
+      "params": {
+        "iIndicatorID": 5035,
+        "vLanguageType": "English"
+      },
+      "attempted_utc": "2026-11-10T10:50:33.676189+00:00",
+      "url": "https://www.dsec.gov.mo/TimeSeriesDatabase.asmx/getIndicatorByID?iIndicatorID=5035&vLanguageType=English",
+      "http_status": 200,
+      "response_file": "data/provenance/indicator_5035.xml",
+      "response_sha256": "08c73d739c137dd024634bd55832225fa669a2efbdc69eac6d5dd7f959c866d1",
+      "status": "parsed_metadata",
+      "indicators": [
+        {
+          "IndicatorID": "5035",
+          "Description": "Residential",
+          "HierarchicalDescription": "Construction and real estate transaction -- Building units transacted -- Value -- Residential",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "1984",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "indicator_5029",
+      "method": "getIndicatorByID",
+      "params": {
+        "iIndicatorID": 5029,
+        "vLanguageType": "English"
+      },
+      "attempted_utc": "2026-11-10T10:50:34.052778+00:00",
+      "url": "https://www.dsec.gov.mo/TimeSeriesDatabase.asmx/getIndicatorByID?iIndicatorID=5029&vLanguageType=English",
+      "http_status": 200,
+      "response_file": "data/provenance/indicator_5029.xml",
+      "response_sha256": "6131d1e6206c96015368b24a451371d1e7d1aae04de681673ab0526f9a4fb165",
+      "status": "parsed_metadata",
+      "indicators": [
+        {
+          "IndicatorID": "5029",
+          "Description": "Residential",
+          "HierarchicalDescription": "Construction and real estate transaction -- Building units transacted -- Number -- Residential",
+          "Val": "true",
+          "SPV": "true",
+          "PPV": "true",
+          "POT": "false",
+          "SPD": "true",
+          "PPD": "true",
+          "MinYear": "1980",
+          "MaxYear": "2026",
+          "frequencies": [
+            "Yearly",
+            "Monthly",
+            "Quarterly"
+          ]
+        }
+      ]
+    }
+  ]
+}

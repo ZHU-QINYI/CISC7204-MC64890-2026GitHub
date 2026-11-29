@@ -1,0 +1,511 @@
+<?xml version="1.0" encoding="utf-8"?>
+<getIndicatorIDResult xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.dsec.gov.mo/">
+  <StatusCode>0</StatusCode>
+  <DSECIndicators>
+    <DSECIndicator>
+      <IndicatorID>1017</IndicatorID>
+      <Description>Imports</Description>
+      <HierarchicalDescription>Expenditure-based GDP, at current prices -- Gross Domestic Product (GDP) -- Imports</HierarchicalDescription>
+      <Val>true</Val>
+      <SPV>true</SPV>
+      <PPV>true</PPV>
+      <POT>true</POT>
+      <SPD>true</SPD>
+      <PPD>true</PPD>
+      <AvailableDataPeriod>
+        <DataPeriod>Yearly</DataPeriod>
+        <DataPeriod>Quarterly</DataPeriod>
+      </AvailableDataPeriod>
+      <MinYear>1998</MinYear>
+      <MaxYear>2010</MaxYear>
+    </DSECIndicator>
+    <DSECIndicator>
+      <IndicatorID>1018</IndicatorID>
+      <Description>Imports of goods</Description>
+      <HierarchicalDescription>Expenditure-based GDP, at current prices -- Gross Domestic Product (GDP) -- Imports -- Imports of goods</HierarchicalDescription>
+      <Val>true</Val>
+      <SPV>true</SPV>
+      <PPV>true</PPV>
+      <POT>true</POT>
+      <SPD>true</SPD>
+      <PPD>true</PPD>
+      <AvailableDataPeriod>
+        <DataPeriod>Yearly</DataPeriod>
+        <DataPeriod>Quarterly</DataPeriod>
+      </AvailableDataPeriod>
+      <MinYear>1998</MinYear>
+      <MaxYear>2010</MaxYear>
+    </DSECIndicator>
+    <DSECIndicator>
+      <IndicatorID>1019</IndicatorID>
+      <Description>Imports of services</Description>
+      <HierarchicalDescription>Expenditure-based GDP, at current prices -- Gross Domestic Product (GDP) -- Imports -- Imports of services</HierarchicalDescription>
+      <Val>true</Val>
+      <SPV>true</SPV>
+      <PPV>true</PPV>
+      <POT>true</POT>
+      <SPD>true</SPD>
+      <PPD>true</PPD>
+      <AvailableDataPeriod>
+        <DataPeriod>Yearly</DataPeriod>
+        <DataPeriod>Quarterly</DataPeriod>
+      </AvailableDataPeriod>
+      <MinYear>1998</MinYear>
+      <MaxYear>2010</MaxYear>
+    </DSECIndicator>
+    <DSECIndicator>
+      <IndicatorID>1034</IndicatorID>
+      <Description>Imports</Description>
+      <HierarchicalDescription>Expenditure-based GDP, at constant prices (2002) -- Imports</HierarchicalDescription>
+      <Val>true</Val>
+      <SPV>true</SPV>
+      <PPV>true</PPV>
+      <POT>true</POT>
+      <SPD>true</SPD>
+      <PPD>true</PPD>
+      <AvailableDataPeriod>
+        <DataPeriod>Yearly</DataPeriod>
+        <DataPeriod>Quarterly</DataPeriod>
+      </AvailableDataPeriod>
+      <MinYear>1998</MinYear>
+      <MaxYear>2010</MaxYear>
+    </DSECIndicator>
+    <DSECIndicator>
+      <IndicatorID>1035</IndicatorID>
+      <Description>Imports of goods</Description>
+      <HierarchicalDescription>Expenditure-based GDP, at constant prices (2002) -- Imports -- Imports of goods</HierarchicalDescription>
+      <Val>true</Val>
+      <SPV>true</SPV>
+      <PPV>true</PPV>
+      <POT>true</POT>
+      <SPD>true</SPD>
+      <PPD>true</PPD>
+      <AvailableDataPeriod>
+        <DataPeriod>Yearly</DataPeriod>
+        <DataPeriod>Quarterly</DataPeriod>
+      </AvailableDataPeriod>
+      <MinYear>1998</MinYear>
+      <MaxYear>2010</MaxYear>
+    </DSECIndicator>
+    <DSECIndicator>
+      <IndicatorID>1036</IndicatorID>
+      <Description>Imports of services</Description>
+      <HierarchicalDescription>Expenditure-based GDP, at constant prices (2002) -- Imports -- Imports of services</HierarchicalDescription>
+      <Val>true</Val>
+      <SPV>true</SPV>
+      <PPV>true</PPV>
+      <POT>true</POT>
+      <SPD>true</SPD>
+      <PPD>true</PPD>
+      <AvailableDataPeriod>
+        <DataPeriod>Yearly</DataPeriod>
+        <DataPeriod>Quarterly</DataPeriod>
+      </AvailableDataPeriod>
+      <MinYear>1998</MinYear>
+      <MaxYear>2010</MaxYear>
+    </DSECIndicator>
+    <DSECIndicator>
+      <IndicatorID>1125</IndicatorID>
+      <Description>Imports</Description>
+      <HierarchicalDescription>National accounts -- Expenditure-based GDP at current prices -- GDP -- Imports</HierarchicalDescription>
+      <Val>true</Val>
+      <SPV>true</SPV>
+      <PPV>true</PPV>
+      <POT>true</POT>
+      <SPD>true</SPD>
+      <PPD>true</PPD>
+      <AvailableDataPeriod>
+        <DataPeriod>Yearly</DataPeriod>
+        <DataPeriod>Quarterly</DataPeriod>
+      </AvailableDataPeriod>
+      <MinYear>1982</MinYear>
+      <MaxYear>2026</MaxYear>
+    </DSECIndicator>
+    <DSECIndicator>
+      <IndicatorID>1126</IndicatorID>
+      <Description>Imports of goods</Description>
+      <HierarchicalDescription>National accounts -- Expenditure-based GDP at current prices -- GDP -- Imports -- Imports of goods</HierarchicalDescription>
+      <Val>true</Val>
+      <SPV>true</SPV>
+      <PPV>true</PPV>
+      <POT>true</POT>
+      <SPD>true</SPD>
+      <PPD>true</PPD>
+      <AvailableDataPeriod>
+        <DataPeriod>Yearly</DataPeriod>
+        <DataPeriod>Quarterly</DataPeriod>
+      </AvailableDataPeriod>
+      <MinYear>1982</MinYear>
+      <MaxYear>2026</MaxYear>
+    </DSECIndicator>
+    <DSECIndicator>
+      <IndicatorID>1127</IndicatorID>
+      <Description>Imports of services</Description>
+      <HierarchicalDescription>National accounts -- Expenditure-based GDP at current prices -- GDP -- Imports -- Imports of services</HierarchicalDescription>
+      <Val>true</Val>
+      <SPV>true</SPV>
+      <PPV>true</PPV>
+      <POT>true</POT>
+      <SPD>true</SPD>
+      <PPD>true</PPD>
+      <AvailableDataPeriod>
+        <DataPeriod>Yearly</DataPeriod>
+        <DataPeriod>Quarterly</DataPeriod>
+      </AvailableDataPeriod>
+      <MinYear>1982</MinYear>
+      <MaxYear>2026</MaxYear>
+    </DSECIndicator>
+    <DSECIndicator>
+      <IndicatorID>1147</IndicatorID>
+      <Description>Imports</Description>
+      <HierarchicalDescription>National accounts -- Expenditure-based GDP, in chained (2024) dollars -- Gross Domestic Product (GDP) -- Imports</HierarchicalDescription>
+      <Val>true</Val>
+      <SPV>false</SPV>
+      <PPV>false</PPV>
+      <POT>false</POT>
+      <SPD>false</SPD>
+      <PPD>false</PPD>
+      <AvailableDataPeriod>
+        <DataPeriod>Yearly</DataPeriod>
+        <DataPeriod>Quarterly</DataPeriod>
+      </AvailableDataPeriod>
+      <MinYear>1982</MinYear>
+      <MaxYear>2026</MaxYear>
+    </DSECIndicator>
+    <DSECIndicator>
+      <IndicatorID>1149</IndicatorID>
+      <Description>Imports of goods</Description>
+      <HierarchicalDescription>National accounts -- Expenditure-based GDP, in chained (2024) dollars -- Gross Domestic Product (GDP) -- Imports -- Imports of goods</HierarchicalDescription>
+      <Val>true</Val>
+      <SPV>false</SPV>
+      <PPV>false</PPV>
+      <POT>false</POT>
+      <SPD>false</SPD>
+      <PPD>false</PPD>
+      <AvailableDataPeriod>
+        <DataPeriod>Yearly</DataPeriod>
+        <DataPeriod>Quarterly</DataPeriod>
+      </AvailableDataPeriod>
+      <MinYear>1982</MinYear>
+      <MaxYear>2026</MaxYear>
+    </DSECIndicator>
+    <DSECIndicator>
+      <IndicatorID>1150</IndicatorID>
+      <Description>Imports of services</Description>
+      <HierarchicalDescription>National accounts -- Expenditure-based GDP, in chained (2024) dollars -- Gross Domestic Product (GDP) -- Imports -- Imports of services</HierarchicalDescription>
+      <Val>true</Val>
+      <SPV>false</SPV>
+      <PPV>false</PPV>
+      <POT>false</POT>
+      <SPD>false</SPD>
+      <PPD>false</PPD>
+      <AvailableDataPeriod>
+        <DataPeriod>Yearly</DataPeriod>
+        <DataPeriod>Quarterly</DataPeriod>
+      </AvailableDataPeriod>
+      <MinYear>1982</MinYear>
+      <MaxYear>2026</MaxYear>
+    </DSECIndicator>
+    <DSECIndicator>
+      <IndicatorID>1171</IndicatorID>
+      <Description>Imports</Description>
+      <HierarchicalDescription>National accounts -- Year-on-year real change -- Gross Domestic Product (GDP) -- Imports</HierarchicalDescription>
+      <Val>true</Val>
+      <SPV>false</SPV>
+      <PPV>false</PPV>
+      <POT>false</POT>
+      <SPD>false</SPD>
+      <PPD>false</PPD>
+      <AvailableDataPeriod>
+        <DataPeriod>Yearly</DataPeriod>
+        <DataPeriod>Quarterly</DataPeriod>
+      </AvailableDataPeriod>
+      <MinYear>1983</MinYear>
+      <MaxYear>2026</MaxYear>
+    </DSECIndicator>
+    <DSECIndicator>
+      <IndicatorID>1173</IndicatorID>
+      <Description>Imports of goods</Description>
+      <HierarchicalDescription>National accounts -- Year-on-year real change -- Gross Domestic Product (GDP) -- Imports -- Imports of goods</HierarchicalDescription>
+      <Val>true</Val>
+      <SPV>false</SPV>
+      <PPV>false</PPV>
+      <POT>false</POT>
+      <SPD>false</SPD>
+      <PPD>false</PPD>
+      <AvailableDataPeriod>
+        <DataPeriod>Yearly</DataPeriod>
+        <DataPeriod>Quarterly</DataPeriod>
+      </AvailableDataPeriod>
+      <MinYear>1983</MinYear>
+      <MaxYear>2026</MaxYear>
+    </DSECIndicator>
+    <DSECIndicator>
+      <IndicatorID>1174</IndicatorID>
+      <Description>Imports of services</Description>
+      <HierarchicalDescription>National accounts -- Year-on-year real change -- Gross Domestic Product (GDP) -- Imports -- Imports of services</HierarchicalDescription>
+      <Val>true</Val>
+      <SPV>false</SPV>
+      <PPV>false</PPV>
+      <POT>false</POT>
+      <SPD>false</SPD>
+      <PPD>false</PPD>
+      <AvailableDataPeriod>
+        <DataPeriod>Yearly</DataPeriod>
+        <DataPeriod>Quarterly</DataPeriod>
+      </AvailableDataPeriod>
+      <MinYear>1983</MinYear>
+      <MaxYear>2026</MaxYear>
+    </DSECIndicator>
+    <DSECIndicator>
+      <IndicatorID>2116</IndicatorID>
+      <Description>Total imports of goods</Description>
+      <HierarchicalDescription>External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- All countries / territories -- Total imports of goods</HierarchicalDescription>
+      <Val>true</Val>
+      <SPV>true</SPV>
+      <PPV>true</PPV>
+      <POT>false</POT>
+      <SPD>true</SPD>
+      <PPD>true</PPD>
+      <AvailableDataPeriod>
+        <DataPeriod>Yearly</DataPeriod>
+        <DataPeriod>Monthly</DataPeriod>
+        <DataPeriod>Quarterly</DataPeriod>
+      </AvailableDataPeriod>
+      <MinYear>2000</MinYear>
+      <MaxYear>2026</MaxYear>
+    </DSECIndicator>
+    <DSECIndicator>
+      <IndicatorID>2132</IndicatorID>
+      <Description>Total imports of goods</Description>
+      <HierarchicalDescription>External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Europe -- European Union -- Total -- Total imports of goods</HierarchicalDescription>
+      <Val>true</Val>
+      <SPV>true</SPV>
+      <PPV>true</PPV>
+      <POT>false</POT>
+      <SPD>true</SPD>
+      <PPD>true</PPD>
+      <AvailableDataPeriod>
+        <DataPeriod>Yearly</DataPeriod>
+        <DataPeriod>Monthly</DataPeriod>
+        <DataPeriod>Quarterly</DataPeriod>
+      </AvailableDataPeriod>
+      <MinYear>2000</MinYear>
+      <MaxYear>2026</MaxYear>
+    </DSECIndicator>
+    <DSECIndicator>
+      <IndicatorID>2147</IndicatorID>
+      <Description>Total imports of goods</Description>
+      <HierarchicalDescription>External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Europe -- European Union -- Germany -- Total imports of goods</HierarchicalDescription>
+      <Val>true</Val>
+      <SPV>true</SPV>
+      <PPV>true</PPV>
+      <POT>false</POT>
+      <SPD>true</SPD>
+      <PPD>true</PPD>
+      <AvailableDataPeriod>
+        <DataPeriod>Yearly</DataPeriod>
+        <DataPeriod>Monthly</DataPeriod>
+        <DataPeriod>Quarterly</DataPeriod>
+      </AvailableDataPeriod>
+      <MinYear>2000</MinYear>
+      <MaxYear>2026</MaxYear>
+    </DSECIndicator>
+    <DSECIndicator>
+      <IndicatorID>2162</IndicatorID>
+      <Description>Total imports of goods</Description>
+      <HierarchicalDescription>External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Europe -- UK -- Total imports of goods</HierarchicalDescription>
+      <Val>true</Val>
+      <SPV>true</SPV>
+      <PPV>true</PPV>
+      <POT>false</POT>
+      <SPD>true</SPD>
+      <PPD>true</PPD>
+      <AvailableDataPeriod>
+        <DataPeriod>Yearly</DataPeriod>
+        <DataPeriod>Monthly</DataPeriod>
+        <DataPeriod>Quarterly</DataPeriod>
+      </AvailableDataPeriod>
+      <MinYear>2000</MinYear>
+      <MaxYear>2026</MaxYear>
+    </DSECIndicator>
+    <DSECIndicator>
+      <IndicatorID>2177</IndicatorID>
+      <Description>Total imports of goods</Description>
+      <HierarchicalDescription>External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Europe -- European Union -- France -- Total imports of goods</HierarchicalDescription>
+      <Val>true</Val>
+      <SPV>true</SPV>
+      <PPV>true</PPV>
+      <POT>false</POT>
+      <SPD>true</SPD>
+      <PPD>true</PPD>
+      <AvailableDataPeriod>
+        <DataPeriod>Yearly</DataPeriod>
+        <DataPeriod>Monthly</DataPeriod>
+        <DataPeriod>Quarterly</DataPeriod>
+      </AvailableDataPeriod>
+      <MinYear>2000</MinYear>
+      <MaxYear>2026</MaxYear>
+    </DSECIndicator>
+    <DSECIndicator>
+      <IndicatorID>2193</IndicatorID>
+      <Description>Total imports of goods</Description>
+      <HierarchicalDescription>External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Americas -- Total -- Total imports of goods</HierarchicalDescription>
+      <Val>true</Val>
+      <SPV>true</SPV>
+      <PPV>true</PPV>
+      <POT>false</POT>
+      <SPD>true</SPD>
+      <PPD>true</PPD>
+      <AvailableDataPeriod>
+        <DataPeriod>Yearly</DataPeriod>
+        <DataPeriod>Monthly</DataPeriod>
+        <DataPeriod>Quarterly</DataPeriod>
+      </AvailableDataPeriod>
+      <MinYear>2000</MinYear>
+      <MaxYear>2026</MaxYear>
+    </DSECIndicator>
+    <DSECIndicator>
+      <IndicatorID>2208</IndicatorID>
+      <Description>Total imports of goods</Description>
+      <HierarchicalDescription>External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Americas -- USA -- Total imports of goods</HierarchicalDescription>
+      <Val>true</Val>
+      <SPV>true</SPV>
+      <PPV>true</PPV>
+      <POT>false</POT>
+      <SPD>true</SPD>
+      <PPD>true</PPD>
+      <AvailableDataPeriod>
+        <DataPeriod>Yearly</DataPeriod>
+        <DataPeriod>Monthly</DataPeriod>
+        <DataPeriod>Quarterly</DataPeriod>
+      </AvailableDataPeriod>
+      <MinYear>2000</MinYear>
+      <MaxYear>2026</MaxYear>
+    </DSECIndicator>
+    <DSECIndicator>
+      <IndicatorID>2224</IndicatorID>
+      <Description>Total imports of goods</Description>
+      <HierarchicalDescription>External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Asia -- Total -- Total imports of goods</HierarchicalDescription>
+      <Val>true</Val>
+      <SPV>true</SPV>
+      <PPV>true</PPV>
+      <POT>false</POT>
+      <SPD>true</SPD>
+      <PPD>true</PPD>
+      <AvailableDataPeriod>
+        <DataPeriod>Yearly</DataPeriod>
+        <DataPeriod>Monthly</DataPeriod>
+        <DataPeriod>Quarterly</DataPeriod>
+      </AvailableDataPeriod>
+      <MinYear>2000</MinYear>
+      <MaxYear>2026</MaxYear>
+    </DSECIndicator>
+    <DSECIndicator>
+      <IndicatorID>2239</IndicatorID>
+      <Description>Total imports of goods</Description>
+      <HierarchicalDescription>External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Asia -- Chinese mainland -- Total imports of goods</HierarchicalDescription>
+      <Val>true</Val>
+      <SPV>true</SPV>
+      <PPV>true</PPV>
+      <POT>false</POT>
+      <SPD>true</SPD>
+      <PPD>true</PPD>
+      <AvailableDataPeriod>
+        <DataPeriod>Yearly</DataPeriod>
+        <DataPeriod>Monthly</DataPeriod>
+        <DataPeriod>Quarterly</DataPeriod>
+      </AvailableDataPeriod>
+      <MinYear>2000</MinYear>
+      <MaxYear>2026</MaxYear>
+    </DSECIndicator>
+    <DSECIndicator>
+      <IndicatorID>2254</IndicatorID>
+      <Description>Total imports of goods</Description>
+      <HierarchicalDescription>External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Asia -- Hong Kong Special Administrative Region -- Total imports of goods</HierarchicalDescription>
+      <Val>true</Val>
+      <SPV>true</SPV>
+      <PPV>true</PPV>
+      <POT>false</POT>
+      <SPD>true</SPD>
+      <PPD>true</PPD>
+      <AvailableDataPeriod>
+        <DataPeriod>Yearly</DataPeriod>
+        <DataPeriod>Monthly</DataPeriod>
+        <DataPeriod>Quarterly</DataPeriod>
+      </AvailableDataPeriod>
+      <MinYear>2000</MinYear>
+      <MaxYear>2026</MaxYear>
+    </DSECIndicator>
+    <DSECIndicator>
+      <IndicatorID>2269</IndicatorID>
+      <Description>Total imports of goods</Description>
+      <HierarchicalDescription>External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Asia -- Taiwan Region -- Total imports of goods</HierarchicalDescription>
+      <Val>true</Val>
+      <SPV>true</SPV>
+      <PPV>true</PPV>
+      <POT>false</POT>
+      <SPD>true</SPD>
+      <PPD>true</PPD>
+      <AvailableDataPeriod>
+        <DataPeriod>Yearly</DataPeriod>
+        <DataPeriod>Monthly</DataPeriod>
+        <DataPeriod>Quarterly</DataPeriod>
+      </AvailableDataPeriod>
+      <MinYear>2000</MinYear>
+      <MaxYear>2026</MaxYear>
+    </DSECIndicator>
+    <DSECIndicator>
+      <IndicatorID>2284</IndicatorID>
+      <Description>Total imports of goods</Description>
+      <HierarchicalDescription>External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Asia -- Japan -- Total imports of goods</HierarchicalDescription>
+      <Val>true</Val>
+      <SPV>true</SPV>
+      <PPV>true</PPV>
+      <POT>false</POT>
+      <SPD>true</SPD>
+      <PPD>true</PPD>
+      <AvailableDataPeriod>
+        <DataPeriod>Yearly</DataPeriod>
+        <DataPeriod>Monthly</DataPeriod>
+        <DataPeriod>Quarterly</DataPeriod>
+      </AvailableDataPeriod>
+      <MinYear>2000</MinYear>
+      <MaxYear>2026</MaxYear>
+    </DSECIndicator>
+    <DSECIndicator>
+      <IndicatorID>60866</IndicatorID>
+      <Description>Taxes on imports</Description>
+      <HierarchicalDescription>National accounts -- Gross domestic product (GDP) at current producers' prices, by production approach -- Taxes on imports</HierarchicalDescription>
+      <Val>true</Val>
+      <SPV>true</SPV>
+      <PPV>true</PPV>
+      <POT>false</POT>
+      <SPD>true</SPD>
+      <PPD>true</PPD>
+      <AvailableDataPeriod>
+        <DataPeriod>Yearly</DataPeriod>
+      </AvailableDataPeriod>
+      <MinYear>1991</MinYear>
+      <MaxYear>2024</MaxYear>
+    </DSECIndicator>
+    <DSECIndicator>
+      <IndicatorID>68774</IndicatorID>
+      <Description>Total imports of goods</Description>
+      <HierarchicalDescription>External merchandise trade -- External Merchandise Trade Statistics -- Values of imports by country / territory of origin -- Asia -- Vietnam -- Total imports of goods</HierarchicalDescription>
+      <Val>true</Val>
+      <SPV>true</SPV>
+      <PPV>true</PPV>
+      <POT>false</POT>
+      <SPD>true</SPD>
+      <PPD>true</PPD>
+      <AvailableDataPeriod>
+        <DataPeriod>Yearly</DataPeriod>
+        <DataPeriod>Monthly</DataPeriod>
+        <DataPeriod>Quarterly</DataPeriod>
+      </AvailableDataPeriod>
+      <MinYear>2000</MinYear>
+      <MaxYear>2026</MaxYear>
+    </DSECIndicator>
+  </DSECIndicators>
+</getIndicatorIDResult>

@@ -1,0 +1,46 @@
+{
+  "data/raw/dsec.xlsx": {
+    "sha256": "cb2476b69687d2d836329dd899e2ac896107d96130a9410d72866a843a22653b",
+    "archive_member": "澳门外贸数据_复核交接_20261103/02_复现与核对/原始依据/dsec.xlsx"
+  },
+  "data/raw/dsec_extended.xlsx": {
+    "sha256": "d1e4f520a1eb27ce8465595d3edc536335d5b26c987c5c7e856d63e464e2accf",
+    "archive_member": "澳门外贸数据_复核交接_20261103/02_复现与核对/原始依据/dsec_扩展数据.xlsx"
+  },
+  "data/reference/analysis_hpi.csv": {
+    "sha256": "d3114f998a3cc60c18a0d270d5a64a517c0ead6433fb94cd3c403cae32c05f4c",
+    "archive_member": "澳门外贸数据_复核交接_20261103/01_两张分析表/analysis_hpi_2011Q1_2026Q2.csv"
+  },
+  "data/reference/analysis_price.csv": {
+    "sha256": "9365aa9ea42994553f632b47754f3b1a3787479816f995dfcdf9f1f0ff890c95",
+    "archive_member": "澳门外贸数据_复核交接_20261103/01_两张分析表/analysis_price_2010Q1_2026Q2.csv"
+  },
+  "data/data_dictionary.csv": {
+    "sha256": "eaf0afe00278175b83179188257b44443b5a423d409e832fa5a46e3b1e7ea752",
+    "archive_member": "澳门外贸数据_复核交接_20261103/01_两张分析表/字段说明.csv"
+  },
+  "data/background/gdp_usd.json": {
+    "sha256": "3956edb05e4e88f7b09b5f15cc99a5b02c2f4353845f1ea107e10660fe9ec58c",
+    "source_url": "https://api.worldbank.org/v2/country/MAC/indicator/NY.GDP.MKTP.CD?format=json&per_page=100",
+    "retrieved_utc": "2026-11-03T13:25:50.196991+00:00",
+    "api_lastupdated": "2026-10-08"
+  },
+  "data/background/goods_exports_usd.json": {
+    "sha256": "206fa273ade97f340bca6eaec960ba4399a281adb96154b97d25cec6a5af14f6",
+    "source_url": "https://api.worldbank.org/v2/country/MAC/indicator/TX.VAL.MRCH.CD.WT?format=json&per_page=100",
+    "retrieved_utc": "2026-11-03T13:25:52.161564+00:00",
+    "api_lastupdated": "2026-10-08"
+  },
+  "data/background/goods_imports_usd.json": {
+    "sha256": "dfe0f68c794141e6305df70ae9db1e0957976c84535077e25363419bf08fa484",
+    "source_url": "https://api.worldbank.org/v2/country/MAC/indicator/TM.VAL.MRCH.CD.WT?format=json&per_page=100",
+    "retrieved_utc": "2026-11-03T13:25:54.153822+00:00",
+    "api_lastupdated": "2026-10-08"
+  },
+  "data/background/service_exports_usd.json": {
+    "sha256": "a3014c5cfb9abfc004612a169d7c9d5821e5c83bf294effcf8985cff3bfaa2ca",
+    "source_url": "https://api.worldbank.org/v2/country/MAC/indicator/BX.GSR.NFSV.CD?format=json&per_page=100",
+    "retrieved_utc": "2026-11-03T13:25:48.354812+00:00",
+    "api_lastupdated": "2026-10-08"
+  }
+}
