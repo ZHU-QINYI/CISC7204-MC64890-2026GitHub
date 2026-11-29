@@ -1,7 +1,7 @@
 # Trade Structure and Residential Property Prices in Macao
 
 **CISC7204 — Data Science and Data Visualization · Class C · Team 02**
-**Final project archive · submitted 29 November 2026**
+**CISC7204 · 2026/27 Semester 1 · Final project archive**
 
 **Team 02:** Ao Liyuan, Wang Liyuan, Xu Xiaoyan, Huang Duanfu, Zhu Qinyi, Lu Mengjie
 
