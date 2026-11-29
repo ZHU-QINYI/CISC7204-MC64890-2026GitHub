@@ -105,8 +105,6 @@ The English notebook reconstructs two quarterly analysis datasets from the suppl
 | `outputs/data_cleaning_verification.json` | Current metadata completeness and unresolved-status checks |
 | `outputs/qa_verification.json` | Current full-run and numerical-preservation verification |
 | `outputs/figures/` | Six report figures and five supplementary figures |
-| `02_数据清洗来源补充说明_20261110.md` | Chinese summary of this data-cleaning supplement |
-| `00_质检与交接说明.md` | Earlier 6 November review, retained as historical context |
 
 Keep the project directory together. From the project directory, install the dependencies in the Python environment you intend to use, then run:
 
